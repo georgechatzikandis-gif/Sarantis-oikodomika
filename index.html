@@ -303,6 +303,24 @@
             <span class="card__line"></span>
           </article>
         </div>
+
+        <div class="featured">
+          <div class="featured__head">
+            <h3 class="featured__title reveal-up"><small>Προϊόντα που εμπιστεύεστε</small>Δημοφιλή προϊόντα</h3>
+            <div class="ptabs reveal-up" id="featuredTabs" role="tablist" aria-label="Φίλτρο ανά εταιρεία">
+              <span class="ptabs__ind" aria-hidden="true"></span>
+              <button type="button" role="tab" data-filter="all">Όλα</button>
+              <button type="button" role="tab" data-filter="isomat" style="--dot:#e31e24"><i></i>ISOMAT</button>
+              <button type="button" role="tab" data-filter="vitex" style="--dot:#1d5fc4"><i></i>VITEX</button>
+              <button type="button" role="tab" data-filter="bauer" style="--dot:#ffd60a"><i></i>BAUER</button>
+            </div>
+          </div>
+          <div class="pgrid" id="featuredGrid" aria-live="polite"></div>
+          <div class="featured__more reveal-up">
+            <a class="btn btn--ghost magnetic ripple" href="products.html"><span>Όλα τα προϊόντα ανά εταιρεία</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -348,33 +366,38 @@
         <div class="pcarousel reveal-up" id="pcarousel" role="region" aria-roledescription="carousel" aria-label="Εταιρείες με τις οποίες συνεργαζόμαστε" tabindex="0">
           <ul class="pc-track">
             <li class="pc-slide" data-i="0">
-              <figure class="pc-card">
+              <figure class="pc-card" data-brand="isomat">
                 <img src="assets/partners/isomat.jpg" alt="Λογότυπο ISOMAT" width="1000" height="694" loading="lazy" decoding="async" draggable="false">
                 <figcaption>ISOMAT</figcaption>
+                <span class="pc-cta">Δείτε τα προϊόντα<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </figure>
             </li>
             <li class="pc-slide" data-i="1">
-              <figure class="pc-card">
+              <figure class="pc-card" data-brand="vitex">
                 <img src="assets/partners/vitex.jpg" alt="Λογότυπο VITEX" width="1000" height="694" loading="lazy" decoding="async" draggable="false">
                 <figcaption>VITEX</figcaption>
+                <span class="pc-cta">Δείτε τα προϊόντα<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </figure>
             </li>
             <li class="pc-slide" data-i="2">
-              <figure class="pc-card">
+              <figure class="pc-card" data-brand="knauf">
                 <img src="assets/partners/knauf.jpg" alt="Λογότυπο KNAUF" width="1000" height="694" loading="lazy" decoding="async" draggable="false">
                 <figcaption>KNAUF</figcaption>
+                <span class="pc-cta">Δείτε τα προϊόντα<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </figure>
             </li>
             <li class="pc-slide" data-i="3">
-              <figure class="pc-card">
+              <figure class="pc-card" data-brand="kebe">
                 <img src="assets/partners/kebe.jpg" alt="Λογότυπο KEBE" width="1000" height="694" loading="lazy" decoding="async" draggable="false">
                 <figcaption>KEBE</figcaption>
+                <span class="pc-cta">Δείτε τα προϊόντα<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </figure>
             </li>
             <li class="pc-slide" data-i="4">
-              <figure class="pc-card">
+              <figure class="pc-card" data-brand="bauer">
                 <img src="assets/partners/bauer.jpg" alt="Λογότυπο BAUER" width="1000" height="694" loading="lazy" decoding="async" draggable="false">
                 <figcaption>BAUER</figcaption>
+                <span class="pc-cta">Δείτε τα προϊόντα<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
               </figure>
             </li>
           </ul>
@@ -762,6 +785,8 @@
     </button>
   </footer>
 
+  <script src="js/products-data.js"></script>
+  <script src="js/catalog.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>

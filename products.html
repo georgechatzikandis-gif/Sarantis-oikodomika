@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Προϊόντα | Σαράντης Οικοδομικά Υλικά</title>
+  <meta name="description" content="Προϊόντα ISOMAT, VITEX, BAUER, KNAUF και KEBE στο κατάστημα Σαράντης Οικοδομικά Υλικά στην Κρεμαστή Ρόδου.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-products">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logoMark" viewBox="-240 -240 480 480">
+      <g transform="rotate(-37)">
+        <rect x="-120" y="-170" width="105" height="100" fill="currentColor"/>
+        <g fill="currentColor">
+          <rect x="3" y="-170" width="30" height="100"/><rect x="3" y="-170" width="210" height="16"/>
+          <rect x="3" y="-142" width="190" height="14"/><rect x="3" y="-113" width="200" height="14"/>
+          <rect x="3" y="-84" width="210" height="14"/>
+        </g>
+        <g fill="currentColor">
+          <rect x="-215" y="-52" width="205" height="18"/><rect x="-215" y="-11" width="205" height="18"/>
+          <rect x="-215" y="30" width="205" height="18"/>
+        </g>
+        <rect x="8" y="-52" width="160" height="100" fill="#FFD60A"/>
+        <rect x="-120" y="66" width="160" height="100" fill="#FFD60A"/>
+        <rect x="58" y="66" width="110" height="100" fill="currentColor"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <header class="header is-scrolled" id="header">
+    <a href="index.html" class="brand" aria-label="Σαράντης — αρχική">
+      <svg class="brand__mark logo-mark" viewBox="-240 -240 480 480" aria-hidden="true"><use href="#logoMark" x="-240" y="-240" width="480" height="480"/></svg>
+      <span class="brand__text"><strong>ΣΑΡΑΝΤΗΣ</strong><small>ΟΙΚΟΔΟΜΙΚΑ ΥΛΙΚΑ</small></span>
+    </a>
+    <nav class="nav--simple" aria-label="Κύριο μενού">
+      <a href="index.html" class="hide-sm">Αρχική</a>
+      <a href="tel:+302241092790" class="hide-sm">22410 92790</a>
+    </nav>
+    <button class="lang-toggle" id="langToggle" type="button" data-lang="el" aria-label="Switch language to English" title="Ελληνικά / English">
+      <span class="lang-toggle__pill" aria-hidden="true"></span>
+      <span class="lang-toggle__opt lang-toggle__opt--el">ΕΛ</span>
+      <span class="lang-toggle__opt lang-toggle__opt--en">EN</span>
+    </button>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Εναλλαγή σε φωτεινό θέμα" title="Φωτεινό / Σκούρο θέμα">
+      <svg class="theme-toggle__icon" viewBox="0 0 24 24" aria-hidden="true">
+        <mask id="moonMask"><rect x="0" y="0" width="24" height="24" fill="#fff"/><circle class="theme-toggle__bite" cx="17" cy="7" r="6" fill="#000"/></mask>
+        <circle class="theme-toggle__core" cx="12" cy="12" r="5.5" mask="url(#moonMask)"/>
+        <g class="theme-toggle__rays">
+          <path d="M12 1.5v2.5M12 20v2.5M1.5 12h2.5M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/>
+        </g>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="bhero" id="bhero">
+      <div class="bhero__bg" aria-hidden="true"><img id="bheroImg" src="assets/partners/isomat.jpg" alt=""></div>
+      <div class="container">
+        <a class="bhero__back" href="index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span>Επιστροφή στην αρχική</span>
+        </a>
+        <h1 class="bhero__name" id="bheroName">ΠΡΟΪΟΝΤΑ</h1>
+        <span class="bhero__line" id="bheroLine"></span>
+        <p class="bhero__tag" id="bheroTag"></p>
+        <div class="bhero__meta" id="bheroMeta"></div>
+      </div>
+    </section>
+
+    <div class="btabs-wrap">
+      <div class="container">
+        <div class="ptabs" id="brandTabs" role="tablist" aria-label="Επιλογή εταιρείας">
+          <span class="ptabs__ind" aria-hidden="true"></span>
+          <button type="button" role="tab" data-filter="all">Όλα</button>
+          <button type="button" role="tab" data-filter="isomat" style="--dot:#e31e24"><i></i>ISOMAT</button>
+          <button type="button" role="tab" data-filter="vitex" style="--dot:#1d5fc4"><i></i>VITEX</button>
+          <button type="button" role="tab" data-filter="bauer" style="--dot:#ffd60a"><i></i>BAUER</button>
+          <button type="button" role="tab" data-filter="knauf" style="--dot:#2aa7df"><i></i>KNAUF</button>
+          <button type="button" role="tab" data-filter="kebe" style="--dot:#1f8a6e"><i></i>KEBE</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="catalog">
+      <div class="container">
+        <div class="pgrid" id="catalogGrid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-foot">
+    <div class="container">
+      <span>© <span id="year">2026</span> Σαράντης Οικοδομικά Υλικά · Λεωφ. Ελευθερίας 1Α, Κρεμαστή 851 04</span>
+      <span><a href="tel:+302241092790">22410 92790</a> · <a href="mailto:sarantis1985@hotmail.com">sarantis1985@hotmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/products-page.js"></script>
+</body>
+</html>

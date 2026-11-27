@@ -159,6 +159,17 @@
     "Επιστροφή στην κορυφή": "Back to top",
     "Ελληνικά / English": "Ελληνικά / English",
 
+    /* product catalogue */
+    "Αρχική": "Home",
+    "Επιστροφή στην αρχική": "Back to home",
+    "Όλα": "All",
+    "Φίλτρο ανά εταιρεία": "Filter by brand",
+    "Προϊόντα που εμπιστεύεστε": "Products you can trust",
+    "Δημοφιλή προϊόντα": "Popular products",
+    "Όλα τα προϊόντα ανά εταιρεία": "All products by brand",
+    "Δείτε τα προϊόντα": "See products",
+    "Σαράντης Οικοδομικά Υλικά · Λεωφ. Ελευθερίας 1Α, Κρεμαστή 851 04": "Sarantis Building Materials · 1A Eleftherias Ave, Kremasti 851 04",
+
     /* messages created by the page script */
     "Συμπληρώστε τα υποχρεωτικά πεδία.": "Please fill in the required fields.",
     "Ευχαριστούμε! Ανοίγει η εφαρμογή email για να στείλετε το μήνυμα.": "Thank you! Your email app is opening so you can send the message.",

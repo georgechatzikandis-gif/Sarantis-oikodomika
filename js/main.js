@@ -486,7 +486,12 @@
     $(".pc-arrow--prev", pc).addEventListener("click", () => go(cur - 1, true));
     $(".pc-arrow--next", pc).addEventListener("click", () => go(cur + 1, true));
     dots.forEach((d) => d.addEventListener("click", () => go(+d.dataset.go, true)));
-    slides.forEach((s, i) => s.addEventListener("click", () => { if (Math.abs(dragDX) < 6 && i !== cur) go(i, true); }));
+    slides.forEach((s, i) => s.addEventListener("click", () => {
+      if (Math.abs(dragDX) >= 6) return;
+      if (i !== cur) { go(i, true); return; }
+      const brand = s.querySelector("[data-brand]");
+      if (brand) window.location.href = `products.html?brand=${brand.dataset.brand}`;
+    }));
     pc.addEventListener("keydown", (e) => {
       if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1, true); }
       if (e.key === "ArrowRight") { e.preventDefault(); go(cur + 1, true); }
@@ -500,12 +505,14 @@
     pc.addEventListener("pointerdown", (e) => {
       if (e.target.closest(".pc-arrow")) return;
       dragX = e.clientX; dragDX = 0;
-      pc.setPointerCapture(e.pointerId);
+      pc._pid = e.pointerId;
     });
     pc.addEventListener("pointermove", (e) => {
       if (dragX === null) return;
       dragDX = e.clientX - dragX;
       if (Math.abs(dragDX) > 6) {
+        // capture only once it is really a drag, so normal taps/clicks still reach the cards
+        if (!pc.hasPointerCapture || !pc.hasPointerCapture(pc._pid)) { try { pc.setPointerCapture(pc._pid); } catch (err) {} }
         pc.classList.add("is-dragging");
         render(dragDX / (slides[0].offsetWidth * 0.6));
       }
@@ -741,6 +748,18 @@
 
   /* ---------- Year ---------- */
   $("#year").textContent = new Date().getFullYear();
+
+  /* ---------- Featured products (homepage) ---------- */
+  const fGrid = $("#featuredGrid");
+  if (fGrid && window.SarCatalog) {
+    window.SarCatalog.mount({ grid: fGrid, tabs: $("#featuredTabs"), filter: "all", limit: 8 });
+    // cards fly in the first time the grid scrolls into view
+    new IntersectionObserver(([e], obs) => {
+      if (!e.isIntersecting) return;
+      obs.disconnect();
+      if (!reduceMotion) { fGrid.classList.remove("is-animating"); void fGrid.offsetWidth; fGrid.classList.add("is-animating"); }
+    }, { threshold: 0.12 }).observe(fGrid);
+  }
 
   /* ---------- Language (Greek / English) ---------- */
   if (window.I18N) window.I18N.init();

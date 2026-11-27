@@ -33,6 +33,18 @@
   $$(".nav__link").forEach((a) => a.setAttribute("data-label", a.textContent.trim()));
 
   /* ---------- Loader ---------- */
+  /* Coming back from the products page (browser Back or "Back to home"):
+     skip the intro and return to the same spot instead of starting over. */
+  const navEntry = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  let returning = false, savedY = 0;
+  try {
+    const flag = sessionStorage.getItem("sar-back");
+    const y = sessionStorage.getItem("sar-y");
+    sessionStorage.removeItem("sar-back");
+    if ((flag || navEntry.type === "back_forward") && y !== null) { returning = true; savedY = +y || 0; }
+  } catch (e) {}
+  window.addEventListener("pagehide", () => { try { sessionStorage.setItem("sar-y", String(Math.round(window.scrollY))); } catch (e) {} });
+
   const loader = $("#loader");
   const bar = $("#loaderBar");
   const pct = $("#loaderPct");
@@ -66,7 +78,15 @@
     });
     setTimeout(() => loader.remove(), 1400);
   }
-  requestAnimationFrame(tickLoader);
+  if (returning) {
+    // no intro: show the page immediately
+    loader.remove();
+    body.classList.remove("is-loading");
+    body.classList.add("is-ready");
+    $$(".hero .reveal-up").forEach((el) => el.classList.add("is-in"));
+  } else {
+    requestAnimationFrame(tickLoader);
+  }
 
   /* ---------- Scroll reveal ---------- */
   const revealEls = $$(".reveal-up:not(.hero .reveal-up), .reveal-mask, .stat");
@@ -697,12 +717,12 @@
   const toTopNow = () => {
     const prev = document.documentElement.style.scrollBehavior;
     document.documentElement.style.scrollBehavior = "auto";
-    window.scrollTo(0, 0);
+    window.scrollTo(0, returning ? savedY : 0);
     document.documentElement.style.scrollBehavior = prev;
   };
   toTopNow();
   window.addEventListener("load", toTopNow);
-  window.addEventListener("pageshow", (e) => { if (e.persisted) toTopNow(); });
+  // a page restored from the browser's back/forward cache is already exactly as it was: leave it
   document.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest('a[href^="#"]');
     if (!a) return;

@@ -74,6 +74,17 @@
   });
   document.addEventListener("langchange", syncTheme);
 
+  /* ---------- back to the homepage without restarting it ---------- */
+  document.querySelectorAll('a[href="index.html"]').forEach((link) => link.addEventListener("click", (e) => {
+    try { sessionStorage.setItem("sar-back", "1"); } catch (err) {}
+    let fromHome = false;
+    try {
+      const r = document.referrer ? new URL(document.referrer) : null;
+      fromHome = !!r && r.origin === location.origin && !/products\.html$/.test(r.pathname);
+    } catch (err) {}
+    if (fromHome && history.length > 1) { e.preventDefault(); history.back(); }
+  }));
+
   $("#year").textContent = new Date().getFullYear();
   if (window.I18N) window.I18N.init();
   syncTheme();

@@ -769,10 +769,21 @@
   /* ---------- Year ---------- */
   $("#year").textContent = new Date().getFullYear();
 
+  /* ---------- Tools section (RAIDER / CAT) ---------- */
+  const tGrid = $("#toolsGrid");
+  if (tGrid && window.SarCatalog) {
+    window.SarCatalog.mount({ grid: tGrid, tabs: $("#toolsTabs"), filter: "all", limit: 8, brands: ["raider", "cat"] });
+    new IntersectionObserver(([e], obs) => {
+      if (!e.isIntersecting) return;
+      obs.disconnect();
+      if (!reduceMotion) { tGrid.classList.remove("is-animating"); void tGrid.offsetWidth; tGrid.classList.add("is-animating"); }
+    }, { threshold: 0.12 }).observe(tGrid);
+  }
+
   /* ---------- Featured products (homepage) ---------- */
   const fGrid = $("#featuredGrid");
   if (fGrid && window.SarCatalog) {
-    window.SarCatalog.mount({ grid: fGrid, tabs: $("#featuredTabs"), filter: "all", limit: 8 });
+    window.SarCatalog.mount({ grid: fGrid, tabs: $("#featuredTabs"), filter: "all", limit: 8, exclude: ["raider", "cat"] });
     // cards fly in the first time the grid scrolls into view
     new IntersectionObserver(([e], obs) => {
       if (!e.isIntersecting) return;

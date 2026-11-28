@@ -118,6 +118,7 @@
     <nav class="nav" id="nav" aria-label="Κύριο μενού">
       <a href="#about" class="nav__link"><span>Η Εταιρεία</span></a>
       <a href="#products" class="nav__link"><span>Προϊόντα</span></a>
+      <a href="#tools" class="nav__link"><span>Εργαλεία</span></a>
       <a href="#services" class="nav__link"><span>Υπηρεσίες</span></a>
       <a href="#partners" class="nav__link"><span>Συνεργάτες</span></a>
       <a href="#contact" class="nav__link"><span>Επικοινωνία</span></a>
@@ -303,8 +304,39 @@
             <span class="card__line"></span>
           </article>
         </div>
+      </div>
+    </section>
 
-        <div class="featured">
+    <!-- ===== Tools ===== -->
+    <section class="section tools" id="tools">
+      <div class="tools__bg" aria-hidden="true"><span>TOOLS</span></div>
+      <div class="container">
+        <div class="featured featured--first">
+          <div class="featured__head">
+            <div>
+              <p class="eyebrow reveal-up">Εργαλεία &amp; Μηχανήματα</p>
+              <h2 class="h2 reveal-up">Τα σωστά εργαλεία<br><span class="hl">για κάθε δουλειά.</span></h2>
+            </div>
+            <div class="ptabs reveal-up" id="toolsTabs" role="tablist" aria-label="Φίλτρο ανά εταιρεία">
+              <span class="ptabs__ind" aria-hidden="true"></span>
+              <button type="button" role="tab" data-filter="all">Όλα</button>
+              <button type="button" role="tab" data-filter="raider" style="--dot:#e30613"><i></i>RAIDER</button>
+              <button type="button" role="tab" data-filter="cat" style="--dot:#ffcd11"><i></i>CAT</button>
+            </div>
+          </div>
+          <div class="pgrid" id="toolsGrid" aria-live="polite"></div>
+          <div class="featured__more reveal-up">
+            <a class="btn btn--ghost magnetic ripple" href="products.html?brand=raider"><span>Όλα τα RAIDER</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost magnetic ripple" href="products.html?brand=cat"><span>Όλα τα CAT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Materials (paints, waterproofing, adhesives) ===== -->
+    <section class="section materials" id="materials">
+      <div class="container">
+        <div class="featured featured--first">
           <div class="featured__head">
             <h3 class="featured__title reveal-up"><small>Προϊόντα που εμπιστεύεστε</small>Δημοφιλή προϊόντα</h3>
             <div class="ptabs reveal-up" id="featuredTabs" role="tablist" aria-label="Φίλτρο ανά εταιρεία">
@@ -314,8 +346,6 @@
               <button type="button" role="tab" data-filter="vitex" style="--dot:#1d5fc4"><i></i>VITEX</button>
               <button type="button" role="tab" data-filter="bauer" style="--dot:#ffd60a"><i></i>BAUER</button>
               <button type="button" role="tab" data-filter="vechro" style="--dot:#56b947"><i></i>VECHRO</button>
-              <button type="button" role="tab" data-filter="raider" style="--dot:#e30613"><i></i>RAIDER</button>
-              <button type="button" role="tab" data-filter="cat" style="--dot:#ffcd11"><i></i>CAT</button>
             </div>
           </div>
           <div class="pgrid" id="featuredGrid" aria-live="polite"></div>
@@ -753,7 +783,7 @@
 
         <nav class="f-col f-reveal" aria-label="Μενού υποσέλιδου">
           <h3 class="f-title">Πλοήγηση</h3>
-          <ul class="f-links"><li><a href="#about"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Η Εταιρεία</span></a></li><li><a href="#products"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Προϊόντα</span></a></li><li><a href="#services"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Υπηρεσίες</span></a></li><li><a href="#partners"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Συνεργάτες</span></a></li><li><a href="#reviews"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Κριτικές</span></a></li><li><a href="#contact"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Επικοινωνία</span></a></li></ul>
+          <ul class="f-links"><li><a href="#about"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Η Εταιρεία</span></a></li><li><a href="#products"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Προϊόντα</span></a></li><li><a href="#tools"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Εργαλεία</span></a></li><li><a href="#services"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Υπηρεσίες</span></a></li><li><a href="#partners"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Συνεργάτες</span></a></li><li><a href="#reviews"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Κριτικές</span></a></li><li><a href="#contact"><svg class="f-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Επικοινωνία</span></a></li></ul>
         </nav>
 
         <div class="f-col f-reveal">

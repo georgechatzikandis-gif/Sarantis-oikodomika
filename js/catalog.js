@@ -82,9 +82,11 @@
   }
 
   /* A grid that can be filtered by brand */
-  function mount({ grid, tabs, filter = "all", limit = 0, onFilter }) {
+  function mount({ grid, tabs, filter = "all", limit = 0, onFilter, brands = null, exclude = null }) {
     let current = filter, list = [];
-    const products = () => DATA.products.filter((p) => current === "all" || p.brand === current);
+    const products = () => DATA.products.filter((p) =>
+      (!brands || brands.includes(p.brand)) && (!exclude || !exclude.includes(p.brand)) &&
+      (current === "all" || p.brand === current));
 
     function paint(animate) {
       list = products();

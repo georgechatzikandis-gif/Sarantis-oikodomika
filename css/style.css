@@ -1525,6 +1525,17 @@ html.has-modal, html.has-modal body { overflow: hidden; }
 .pmodal__media--photo .pmodal__count { color: #ddd; }
 .pcard[style*="#ffcd11"] .pcard__brand, .pmodal__panel[style*="#ffcd11"] .pcard__brand { color: #0a0a0a; }
 
+/* ---------- Tools & materials sections ---------- */
+.tools { background: var(--ink); overflow: hidden; overflow: clip; position: relative; }
+.tools::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
+  background: repeating-linear-gradient(-45deg, var(--yellow) 0 18px, #0a0a0a 18px 36px); background-size: 51px 51px; animation: stripeMove 1.6s linear infinite; }
+.tools__bg { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-end; pointer-events: none; }
+.tools__bg span { font-size: clamp(120px, 22vw, 340px); font-weight: 900; line-height: .8; color: var(--ghost); }
+.tools .container { position: relative; z-index: 1; }
+.materials { background: var(--black); }
+.featured--first { margin-top: 0; }
+.featured__more { gap: 12px; flex-wrap: wrap; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

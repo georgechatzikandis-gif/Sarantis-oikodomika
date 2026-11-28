@@ -160,6 +160,11 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Εργαλεία & Μηχανήματα": "Tools & Machinery",
+    "Τα σωστά εργαλεία": "The right tools",
+    "για κάθε δουλειά.": "for every job.",
+    "Όλα τα RAIDER": "All RAIDER",
+    "Όλα τα CAT": "All CAT",
     "Αρχική": "Home",
     "Επιστροφή στην αρχική": "Back to home",
     "Όλα": "All",

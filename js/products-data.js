@@ -26,11 +26,11 @@ window.SAR_DATA = {
       tag: { el: "Οικολογικά χρώματα εσωτερικών & εξωτερικών χώρων", en: "Eco-friendly interior & exterior paints" },
     },
     raider: {
-      name: "RAIDER", color: "#e30613", img: "assets/products/raider-mitre-saw.jpg", site: "https://www.raider.bg",
+      name: "RAIDER", color: "#e30613", img: "assets/partners/raider.jpg", site: "https://www.raider.bg",
       tag: { el: "Ηλεκτρικά εργαλεία, μηχανήματα & εργαλεία κήπου", en: "Power tools, machinery & garden tools" },
     },
     cat: {
-      name: "CAT", color: "#ffcd11", img: "assets/products/cat-dx27.jpg", site: "https://www.cattools.eu",
+      name: "CAT", color: "#ffcd11", img: "assets/partners/cat.jpg", site: "https://www.cattools.eu",
       tag: { el: "Επαγγελματικά ηλεκτρικά εργαλεία & εργαλεία μπαταρίας", en: "Professional power & cordless tools" },
     },
     kebe: {

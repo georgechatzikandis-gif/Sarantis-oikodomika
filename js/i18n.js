@@ -180,7 +180,7 @@
     "Ευχαριστούμε! Ανοίγει η εφαρμογή email για να στείλετε το μήνυμα.": "Thank you! Your email app is opening so you can send the message.",
   };
   // "Μετάβαση στο X" / "Λογότυπο X" (partner carousel)
-  ["ISOMAT", "VITEX", "KNAUF", "KEBE", "BAUER"].forEach((b) => {
+  ["ISOMAT", "VITEX", "KNAUF", "KEBE", "BAUER", "RAIDER", "CAT"].forEach((b) => {
     EN["Μετάβαση στο " + b] = "Go to " + b;
     EN["Λογότυπο " + b] = b + " logo";
   });

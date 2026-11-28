@@ -1516,6 +1516,15 @@ html.has-modal, html.has-modal body { overflow: hidden; }
   .page-products .nav--simple .hide-sm { display: none; }
 }
 
+/* products shown as full studio photos (tools) */
+.pcard--photo .pcard__media { background: #111; }
+.pcard--photo .pcard__media img { object-fit: cover; padding: 0; transform: none; }
+.pcard--photo:hover .pcard__media img { transform: scale(1.08); filter: none; }
+.pmodal__media--photo { background: #111; }
+.pmodal__media--photo img { object-fit: cover; padding: 0; max-height: none; animation: pmImg .8s var(--ease) both; }
+.pmodal__media--photo .pmodal__count { color: #ddd; }
+.pcard[style*="#ffcd11"] .pcard__brand, .pmodal__panel[style*="#ffcd11"] .pcard__brand { color: #0a0a0a; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

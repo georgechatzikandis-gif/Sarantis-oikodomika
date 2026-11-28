@@ -31,6 +31,7 @@
   };
   const lang = () => (document.documentElement.lang === "en" ? "en" : "el");
   const tr = () => L[lang()];
+  const pname = (p) => (lang() === "en" && p.nameEn ? p.nameEn : p.name);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const PHONE = "+302241092790", PHONE_TXT = "22410 92790", MAIL = "sarantis1985@hotmail.com";
@@ -49,16 +50,16 @@
   /* ---------- cards ---------- */
   function cardHTML(p, i) {
     const b = DATA.brands[p.brand], t = tr(), lg = lang();
-    return `<article class="pcard" style="--bc:${b.color};--i:${i}" data-id="${p.id}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(p.name)} – ${esc(t.details)}">
+    return `<article class="pcard${p.photo ? " pcard--photo" : ""}" style="--bc:${b.color};--i:${i}" data-id="${p.id}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(pname(p))} – ${esc(t.details)}">
       <div class="pcard__media">
         <span class="pcard__brand">${b.name}</span>
         ${p.badge === "new" ? `<span class="pcard__badge">${t.isNew}</span>` : ""}
-        <img src="${p.img}" alt="${esc(p.name)}" width="640" height="640" loading="lazy" decoding="async" draggable="false">
+        <img src="${p.img}" alt="${esc(pname(p))}" width="640" height="640" loading="lazy" decoding="async" draggable="false">
         <span class="pcard__shine" aria-hidden="true"></span>
       </div>
       <div class="pcard__body">
         <span class="pcard__cat">${esc(p.cat[lg])}</span>
-        <h3 class="pcard__name">${esc(p.name)}</h3>
+        <h3 class="pcard__name">${esc(pname(p))}</h3>
         <p class="pcard__desc">${esc(p.desc[lg])}</p>
         <span class="pcard__more">${t.details}${ICON.arrow}</span>
       </div>
@@ -201,18 +202,18 @@
     prev.innerHTML = ICON.left; next.innerHTML = ICON.right;
     prev.setAttribute("aria-label", t.prev); next.setAttribute("aria-label", t.next);
     prev.hidden = next.hidden = mList.length < 2;
-    const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(t.subject(p.name))}&body=${encodeURIComponent(t.body(p.name))}`;
+    const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(t.subject(pname(p)))}&body=${encodeURIComponent(t.body(pname(p)))}`;
     const c = modal.querySelector(".pmodal__content");
     c.innerHTML = `
-      <div class="pmodal__media">
+      <div class="pmodal__media${p.photo ? " pmodal__media--photo" : ""}">
         <span class="pcard__brand">${b.name}</span>
         ${p.badge === "new" ? `<span class="pcard__badge">${t.isNew}</span>` : ""}
-        <img src="${p.img}" alt="${esc(p.name)}" width="640" height="640">
+        <img src="${p.img}" alt="${esc(pname(p))}" width="640" height="640">
         <span class="pmodal__count">${mIdx + 1} / ${mList.length}</span>
       </div>
       <div class="pmodal__info">
         <span class="pcard__cat">${esc(p.cat[lg])}</span>
-        <h2 id="pmTitle">${esc(p.name)}</h2>
+        <h2 id="pmTitle">${esc(pname(p))}</h2>
         <p class="pmodal__desc">${esc(p.desc[lg])}</p>
         <h4>${t.features}</h4>
         <ul class="pmodal__feats">${p.feats[lg].map((f, i) => `<li style="--i:${i}">${ICON.check}<span>${esc(f)}</span></li>`).join("")}</ul>

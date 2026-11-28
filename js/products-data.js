@@ -40,7 +40,6 @@ window.SAR_DATA = {
   },
 
   products: [
-    /* ---------------- ISOMAT ---------------- */
     {
       id: "isoflex-pua-590", brand: "isomat", name: "ISOFLEX-PUA 590", img: "assets/products/isomat-isoflex-pua-590.jpg", badge: "new",
       url: "https://www.isomat.gr/product/isoflex-pua-590/",
@@ -137,8 +136,6 @@ window.SAR_DATA = {
         { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "25 kg", en: "25 kg" } },
       ],
     },
-
-    /* ---------------- VITEX ---------------- */
     {
       id: "vitex-classic", brand: "vitex", name: "VITEX CLASSIC", img: "assets/products/vitex-classic.jpg",
       url: "https://www.vitex.gr/product/vitex-classic/",
@@ -187,8 +184,6 @@ window.SAR_DATA = {
       },
       specs: [{ k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι", en: "Exterior" } }],
     },
-
-    /* ---------------- VECHRO ---------------- */
     {
       id: "smaltoplast-extra", brand: "vechro", name: "SMALTOPLAST EXTRA", img: "assets/products/vechro-smaltoplast-extra.jpg",
       url: "https://www.vechro.gr/proioda/smaltoplast-extra",
@@ -260,8 +255,6 @@ window.SAR_DATA = {
         { k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι · Τοίχος", en: "Exterior · Walls" } },
       ],
     },
-
-    /* ---------------- BAUER ---------------- */
     {
       id: "ecoflex-gel", brand: "bauer", name: "Ecoflex Gel", img: "assets/products/bauer-ecoflex-gel.jpg",
       url: "https://netbauer.com/el/product/ecoflex-gel/",
@@ -356,7 +349,73 @@ window.SAR_DATA = {
       ],
     },
 
-    /* ---------------- RAIDER & CAT tools ---------------- */
+    /* ---------------- CAT tools ---------------- */
+    {
+      id: "cat-dx21", brand: "cat", name: "CAT DX21 Περιστροφικό πιστολέτο μπαταρίας 18V", nameEn: "CAT DX21 18V Cordless rotary hammer", img: "assets/products/cat-dx21.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },
+      desc: { el: "Πιστολέτο SDS μπαταρίας 18V για τρυπήματα και ελαφριά καθαιρέσεις σε μπετόν και τοιχοποιία.", en: "18V cordless SDS rotary hammer for drilling and light chiselling in concrete and masonry." },
+      feats: { el: ["Μπαταρία 18V Li-Ion (DX2 2Ah)", "Επιλογέας λειτουργιών", "Βοηθητική λαβή"], en: ["18V Li-Ion battery (DX2 2Ah)", "Mode selector", "Auxiliary handle"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx27", brand: "cat", name: "CAT DX27 Περιστροφικό πιστολέτο", nameEn: "CAT DX27 Rotary hammer", img: "assets/products/cat-dx27.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Ηλεκτρικό πιστολέτο SDS για τρυπήματα και σκαψίματα σε μπετόν και τοιχοποιία.", en: "Corded SDS rotary hammer for drilling and chiselling in concrete and masonry." },
+      feats: { el: ["Επιλογέας λειτουργιών", "Ρύθμιση στροφών", "Βοηθητική λαβή"], en: ["Mode selector", "Speed control", "Auxiliary handle"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx2130", brand: "cat", name: "CAT DX2130 Περιστροφικό πιστολέτο", nameEn: "CAT DX2130 Rotary hammer", img: "assets/products/cat-dx2130.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Ηλεκτρικό περιστροφικό πιστολέτο SDS για τρυπήματα και σκαψίματα σε μπετόν, τούβλο και πέτρα.", en: "Corded SDS rotary hammer for drilling and chiselling in concrete, brick and stone." },
+      feats: { el: ["Επιλογέας λειτουργιών: τρυπάνι, κρουστικό, σκαπτικό", "Βοηθητική λαβή με οδηγό βάθους", "Εργονομική λαβή με αντιολισθητική επένδυση"], en: ["Mode selector: drill, hammer drill, chisel", "Auxiliary handle with depth guide", "Ergonomic handle with non-slip grip"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx2010", brand: "cat", name: "CAT DX2010 Κατεδαφιστικό πιστολέτο", nameEn: "CAT DX2010 Demolition hammer", img: "assets/products/cat-dx2010.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Ηλεκτρικό κατεδαφιστικό πιστολέτο για σκαψίματα, καθαιρέσεις και ξήλωμα πλακιδίων.", en: "Corded demolition hammer for chiselling, breaking and removing tiles." },
+      feats: { el: ["Ισχυρή κρούση για σκάψιμο σε μπετόν και τοιχοποιία", "Βοηθητική λαβή για σταθερό κράτημα", "Στιβαρή κατασκευή για εργοτάξιο"], en: ["Powerful impact for chiselling concrete and masonry", "Auxiliary handle for a firm grip", "Rugged build for the job site"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx15", brand: "cat", name: "CAT DX15 Κρουστικό δραπανοκατσάβιδο μπαταρίας", nameEn: "CAT DX15 Cordless hammer drill", img: "assets/products/cat-dx15.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },
+      desc: { el: "Κρουστικό δραπανοκατσάβιδο μπαταρίας για βίδωμα και τρυπήματα σε ξύλο, μέταλλο και τοιχοποιία.", en: "Cordless hammer drill-driver for screwing and drilling in wood, metal and masonry." },
+      feats: { el: ["Διαθέσιμο με συμπαγή μπαταρία ή μπαταρία 18V DX2 2Ah", "Ρύθμιση ροπής", "Εργονομική λαβή"], en: ["Available with a compact battery or an 18V DX2 2Ah battery", "Adjustable torque", "Ergonomic grip"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx35", brand: "cat", name: "CAT DX35 Γωνιακός τροχός", nameEn: "CAT DX35 Angle grinder", img: "assets/products/cat-dx35.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Γωνιακός τροχός με μακριά λαβή για κοπή και λείανση μετάλλων, πλακιδίων και πέτρας.", en: "Angle grinder with long handle for cutting and grinding metal, tiles and stone." },
+      feats: { el: ["Μακριά εργονομική λαβή", "Προφυλακτήρας δίσκου", "Βοηθητική λαβή"], en: ["Long ergonomic handle", "Disc guard", "Auxiliary handle"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx37", brand: "cat", name: "CAT DX37 Γωνιακός τροχός 750W", nameEn: "CAT DX37 750W Angle grinder", img: "assets/products/cat-dx37.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Γωνιακός τροχός 750W, ελαφρύς και εύχρηστος για κοπή και λείανση.", en: "750W angle grinder, light and easy to handle for cutting and grinding." },
+      feats: { el: ["Ισχύς 750W", "Συμπαγής και ελαφρύς", "Βοηθητική λαβή και προφυλακτήρας"], en: ["750W power", "Compact and lightweight", "Auxiliary handle and guard"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx3090", brand: "cat", name: "CAT DX3090 Γωνιακός τροχός", nameEn: "CAT DX3090 Angle grinder", img: "assets/products/cat-dx3090.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Γωνιακός τροχός για κοπή και λείανση μετάλλων και δομικών υλικών.", en: "Angle grinder for cutting and grinding metal and building materials." },
+      feats: { el: ["Συμπαγής σχεδίαση", "Διακόπτης με ασφάλεια", "Βοηθητική λαβή και προφυλακτήρας"], en: ["Compact design", "Safety switch", "Auxiliary handle and guard"] },
+      specs: [],
+    },
+
+    /* ---------------- RAIDER tools ---------------- */
     {
       id: "raider-generator", brand: "raider", name: "RAIDER Γεννήτρια βενζίνης 7.0 HP", nameEn: "RAIDER Petrol generator 7.0 HP", img: "assets/products/raider-generator.jpg", photo: true,
       url: "https://www.raider.bg",
@@ -427,70 +486,6 @@ window.SAR_DATA = {
       cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },
       desc: { el: "Κρουστικό δραπανοκατσάβιδο μπαταρίας με κινητήρα brushless και βοηθητική λαβή.", en: "Cordless hammer drill-driver with brushless motor and side handle." },
       feats: { el: ["Κινητήρας brushless – περισσότερη δύναμη, μεγαλύτερη διάρκεια", "Κρουστική λειτουργία για τούβλο και μπετόν", "Βοηθητική πλαϊνή λαβή"], en: ["Brushless motor – more power, longer life", "Hammer mode for brick and concrete", "Auxiliary side handle"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx21", brand: "cat", name: "CAT DX21 Περιστροφικό πιστολέτο μπαταρίας 18V", nameEn: "CAT DX21 18V Cordless rotary hammer", img: "assets/products/cat-dx21.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },
-      desc: { el: "Πιστολέτο SDS μπαταρίας 18V για τρυπήματα και ελαφριά καθαιρέσεις σε μπετόν και τοιχοποιία.", en: "18V cordless SDS rotary hammer for drilling and light chiselling in concrete and masonry." },
-      feats: { el: ["Μπαταρία 18V Li-Ion (DX2 2Ah)", "Επιλογέας λειτουργιών", "Βοηθητική λαβή"], en: ["18V Li-Ion battery (DX2 2Ah)", "Mode selector", "Auxiliary handle"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx27", brand: "cat", name: "CAT DX27 Περιστροφικό πιστολέτο", nameEn: "CAT DX27 Rotary hammer", img: "assets/products/cat-dx27.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Ηλεκτρικό πιστολέτο SDS για τρυπήματα και σκαψίματα σε μπετόν και τοιχοποιία.", en: "Corded SDS rotary hammer for drilling and chiselling in concrete and masonry." },
-      feats: { el: ["Επιλογέας λειτουργιών", "Ρύθμιση στροφών", "Βοηθητική λαβή"], en: ["Mode selector", "Speed control", "Auxiliary handle"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx2130", brand: "cat", name: "CAT DX2130 Περιστροφικό πιστολέτο", nameEn: "CAT DX2130 Rotary hammer", img: "assets/products/cat-dx2130.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Ηλεκτρικό περιστροφικό πιστολέτο SDS για τρυπήματα και σκαψίματα σε μπετόν, τούβλο και πέτρα.", en: "Corded SDS rotary hammer for drilling and chiselling in concrete, brick and stone." },
-      feats: { el: ["Επιλογέας λειτουργιών: τρυπάνι, κρουστικό, σκαπτικό", "Βοηθητική λαβή με οδηγό βάθους", "Εργονομική λαβή με αντιολισθητική επένδυση"], en: ["Mode selector: drill, hammer drill, chisel", "Auxiliary handle with depth guide", "Ergonomic handle with non-slip grip"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx2010", brand: "cat", name: "CAT DX2010 Κατεδαφιστικό πιστολέτο", nameEn: "CAT DX2010 Demolition hammer", img: "assets/products/cat-dx2010.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Ηλεκτρικό κατεδαφιστικό πιστολέτο για σκαψίματα, καθαιρέσεις και ξήλωμα πλακιδίων.", en: "Corded demolition hammer for chiselling, breaking and removing tiles." },
-      feats: { el: ["Ισχυρή κρούση για σκάψιμο σε μπετόν και τοιχοποιία", "Βοηθητική λαβή για σταθερό κράτημα", "Στιβαρή κατασκευή για εργοτάξιο"], en: ["Powerful impact for chiselling concrete and masonry", "Auxiliary handle for a firm grip", "Rugged build for the job site"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx15", brand: "cat", name: "CAT DX15 Κρουστικό δραπανοκατσάβιδο μπαταρίας", nameEn: "CAT DX15 Cordless hammer drill", img: "assets/products/cat-dx15.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },
-      desc: { el: "Κρουστικό δραπανοκατσάβιδο μπαταρίας για βίδωμα και τρυπήματα σε ξύλο, μέταλλο και τοιχοποιία.", en: "Cordless hammer drill-driver for screwing and drilling in wood, metal and masonry." },
-      feats: { el: ["Διαθέσιμο με συμπαγή μπαταρία ή μπαταρία 18V DX2 2Ah", "Ρύθμιση ροπής", "Εργονομική λαβή"], en: ["Available with a compact battery or an 18V DX2 2Ah battery", "Adjustable torque", "Ergonomic grip"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx35", brand: "cat", name: "CAT DX35 Γωνιακός τροχός", nameEn: "CAT DX35 Angle grinder", img: "assets/products/cat-dx35.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Γωνιακός τροχός με μακριά λαβή για κοπή και λείανση μετάλλων, πλακιδίων και πέτρας.", en: "Angle grinder with long handle for cutting and grinding metal, tiles and stone." },
-      feats: { el: ["Μακριά εργονομική λαβή", "Προφυλακτήρας δίσκου", "Βοηθητική λαβή"], en: ["Long ergonomic handle", "Disc guard", "Auxiliary handle"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx37", brand: "cat", name: "CAT DX37 Γωνιακός τροχός 750W", nameEn: "CAT DX37 750W Angle grinder", img: "assets/products/cat-dx37.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Γωνιακός τροχός 750W, ελαφρύς και εύχρηστος για κοπή και λείανση.", en: "750W angle grinder, light and easy to handle for cutting and grinding." },
-      feats: { el: ["Ισχύς 750W", "Συμπαγής και ελαφρύς", "Βοηθητική λαβή και προφυλακτήρας"], en: ["750W power", "Compact and lightweight", "Auxiliary handle and guard"] },
-      specs: [],
-    },
-    {
-      id: "cat-dx3090", brand: "cat", name: "CAT DX3090 Γωνιακός τροχός", nameEn: "CAT DX3090 Angle grinder", img: "assets/products/cat-dx3090.jpg", photo: true,
-      url: "https://www.cattools.eu",
-      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
-      desc: { el: "Γωνιακός τροχός για κοπή και λείανση μετάλλων και δομικών υλικών.", en: "Angle grinder for cutting and grinding metal and building materials." },
-      feats: { el: ["Συμπαγής σχεδίαση", "Διακόπτης με ασφάλεια", "Βοηθητική λαβή και προφυλακτήρας"], en: ["Compact design", "Safety switch", "Auxiliary handle and guard"] },
       specs: [],
     },
   ],

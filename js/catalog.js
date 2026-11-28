@@ -210,7 +210,7 @@
       <div class="pmodal__media${p.photo ? " pmodal__media--photo" : ""}">
         <span class="pcard__brand">${b.name}</span>
         ${p.badge === "new" ? `<span class="pcard__badge">${t.isNew}</span>` : ""}
-        <img src="${p.img}" alt="${esc(pname(p))}" width="640" height="640">
+        <img src="${p.photo ? p.img.replace("assets/products/", "assets/products/full/") : p.img}" alt="${esc(pname(p))}">
         <span class="pmodal__count">${mIdx + 1} / ${mList.length}</span>
       </div>
       <div class="pmodal__info">

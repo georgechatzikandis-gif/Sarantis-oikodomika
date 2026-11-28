@@ -1758,3 +1758,8 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
 body:has(.fab.is-open) .to-top { opacity: 0 !important; pointer-events: none !important; }
 .fab { pointer-events: none; }
 .fab__btn { pointer-events: auto; }
+
+/* tool photos in the details window: show the whole photo, not a zoomed crop */
+.pmodal__media--photo { background: #0d0d0e; padding: 0; }
+.pmodal__media--photo img { width: 100%; height: auto; max-height: 72vh; object-fit: contain; padding: 0; }
+@media (max-width: 820px) { .pmodal__media--photo { aspect-ratio: auto; } .pmodal__media--photo img { max-height: 46vh; } }

@@ -21,6 +21,10 @@ window.SAR_DATA = {
       name: "KNAUF", color: "#2aa7df", img: "assets/partners/knauf.jpg", site: "https://www.knauf.gr",
       tag: { el: "Γυψοσανίδες & συστήματα ξηράς δόμησης", en: "Plasterboard & drywall systems" },
     },
+    vechro: {
+      name: "VECHRO", color: "#56b947", img: "assets/products/vechro-smaltoplast-extra.jpg", site: "https://www.vechro.gr",
+      tag: { el: "Οικολογικά χρώματα εσωτερικών & εξωτερικών χώρων", en: "Eco-friendly interior & exterior paints" },
+    },
     kebe: {
       name: "KEBE", color: "#1f8a6e", img: "assets/partners/kebe.jpg", site: "https://www.kebe.gr",
       tag: { el: "Κόλλες, κονιάματα & δομικά υλικά", en: "Adhesives, mortars & building materials" },
@@ -174,6 +178,79 @@ window.SAR_DATA = {
         en: ["4 in 1: insulates, paints, fills hairline cracks, breathes", "Stays elastic from −25 °C to +110 °C", "Ideal for seaside areas", "Certified cool paint"],
       },
       specs: [{ k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι", en: "Exterior" } }],
+    },
+
+    /* ---------------- VECHRO ---------------- */
+    {
+      id: "smaltoplast-extra", brand: "vechro", name: "SMALTOPLAST EXTRA", img: "assets/products/vechro-smaltoplast-extra.jpg",
+      url: "https://www.vechro.gr/proioda/smaltoplast-extra",
+      cat: { el: "Πλαστικά χρώματα", en: "Interior emulsions" },
+      desc: { el: "Οικολογικό ματ πλαστικό χρώμα εσωτερικής χρήσης, υψηλής καλυπτικότητας και λευκότητας, με άριστη αντοχή στο συχνό πλύσιμο.",
+              en: "Eco-friendly matt emulsion for interiors, with high coverage and whiteness and excellent resistance to frequent washing." },
+      feats: {
+        el: ["Κορυφαία απόδοση και καλυπτικότητα", "Υψηλή λευκότητα", "Αντοχή στο πλύσιμο (Κλάση 1, EN 13300)", "Κλάση A+ στην ποιότητα αέρα εσωτερικών χώρων", "Χαμηλής οσμής – απλώνει θαυμάσια"],
+        en: ["Top coverage and spreading rate", "High whiteness", "Washable (Class 1, EN 13300)", "A+ indoor air quality", "Low odour – spreads beautifully"],
+      },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Εσωτερικοί χώροι · Τοίχος", en: "Interior · Walls" } },
+        { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "375 ml, 750 ml, 3 lt, 10 lt", en: "375 ml, 750 ml, 3 L, 10 L" } },
+      ],
+    },
+    {
+      id: "smaltoplast-silk", brand: "vechro", name: "SMALTOPLAST SILK", img: "assets/products/vechro-smaltoplast-silk.jpg",
+      url: "https://www.vechro.gr/proioda/smaltoplast-silk",
+      cat: { el: "Πλαστικά χρώματα", en: "Interior emulsions" },
+      desc: { el: "Οικολογικό χρώμα εσωτερικής χρήσης με βελουτέ ματ φινίρισμα, για χώρους που διαμένουν άτομα με αλλεργίες και άσθμα.",
+              en: "Eco-friendly interior paint with a velvet-matt finish, for homes of people with allergies and asthma." },
+      feats: {
+        el: ["Άοσμο και αντιμικροβιακό", "Μόνιμη δράση κατά της μούχλας", "Δε λεκιάζει – εύκολο καθάρισμα", "Αντοχή στο πλύσιμο (Κλάση 1, EN 13300)", "A+ ποιότητα αέρα εσωτερικών χώρων"],
+        en: ["Odourless and antimicrobial", "Long-lasting protection against mould", "Stain-resistant – easy to clean", "Washable (Class 1, EN 13300)", "A+ indoor air quality"],
+      },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Εσωτερικοί χώροι · Τοίχος", en: "Interior · Walls" } },
+      ],
+    },
+    {
+      id: "smaltoplast-kitchen-bath", brand: "vechro", name: "SMALTOPLAST KITCHEN & BATH", img: "assets/products/vechro-smaltoplast-kitchen-bath.jpg",
+      url: "https://www.vechro.gr/proioda/smaltoplast-kitchen-and-bath",
+      cat: { el: "Πλαστικά χρώματα", en: "Interior emulsions" },
+      desc: { el: "Αντιμυκητιακό ματ πλαστικό οικολογικό χρώμα εσωτερικής χρήσης. Ιδανικό για μπάνια και κουζίνες.",
+              en: "Anti-fungal, eco-friendly matt emulsion for interiors. Ideal for bathrooms and kitchens." },
+      feats: {
+        el: ["Οικολογικό αντιμυκητιακό", "Αντοχή στο πλύσιμο (Κλάση 1, EN 13300)", "Υψηλή καλυπτικότητα και λευκότητα", "Δουλεύεται εύκολα – απλώνει θαυμάσια"],
+        en: ["Eco-friendly anti-fungal", "Washable (Class 1, EN 13300)", "High coverage and whiteness", "Easy to apply – spreads beautifully"],
+      },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Μπάνια & κουζίνες · Τοίχος", en: "Bathrooms & kitchens · Walls" } },
+      ],
+    },
+    {
+      id: "smaltoplast-acrylic", brand: "vechro", name: "SMALTOPLAST 100% ACRYLIC", img: "assets/products/vechro-smaltoplast-acrylic.jpg",
+      url: "https://www.vechro.gr/proioda/smaltoplast-100-akryliko",
+      cat: { el: "Ακρυλικά χρώματα", en: "Exterior acrylics" },
+      desc: { el: "Οικολογικό 100% ακρυλικό χρώμα εξαιρετικής ποιότητας για εξωτερικές επιφάνειες, με μακροχρόνια προστασία.",
+              en: "Eco-friendly, top-quality 100% acrylic paint for exterior surfaces, with long-lasting protection." },
+      feats: {
+        el: ["Υψηλή αντοχή στις δυσμενείς καιρικές συνθήκες", "Αντοχή στην υπεριώδη ακτινοβολία και στα αλκάλια", "Εξαιρετική πρόσφυση και καλή αδιαβροχοποίηση", "Ψυχρό ανακλαστικό χρώμα, χαμηλής οσμής"],
+        en: ["High resistance to harsh weather", "Resists UV radiation and alkalis", "Excellent adhesion and good water-proofing", "Cool reflective paint, low odour"],
+      },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι · Τοίχος, μπετόν", en: "Exterior · Walls, concrete" } },
+      ],
+    },
+    {
+      id: "pro-fiber-elastic", brand: "vechro", name: "VECHRO PRO FIBER ELASTIC", img: "assets/products/vechro-pro-fiber-elastic.jpg",
+      url: "https://www.vechro.gr/proioda/vechro-pro-fiber-elastic",
+      cat: { el: "Στεγανωτικά χρώματα", en: "Waterproof paints" },
+      desc: { el: "Ινοπλισμένο ελαστομερές ακρυλικό χρώμα εξωτερικής τοιχοποιίας, που καλύπτει και γεφυρώνει τις ρωγμές.",
+              en: "Fibre-reinforced elastomeric acrylic paint for exterior walls that covers and bridges cracks." },
+      feats: {
+        el: ["Ενισχυμένη ικανότητα γεφύρωσης ρωγμών", "Ελαστικό ακόμα και στους −20 °C", "Ενισχυμένη υδροφοβία – μη περατό από το νερό (DIN EN 1062-3)", "Υψηλή αντοχή στην UV ακτινοβολία – λιγότεροι ρύποι", "Ιδανικό και για ανακαίνιση θερμοπροσόψεων"],
+        en: ["Enhanced crack-bridging ability", "Stays elastic even at −20 °C", "Enhanced water repellency – waterproof (DIN EN 1062-3)", "High UV resistance – stays cleaner", "Also ideal for renovating ETICS façades"],
+      },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι · Τοίχος", en: "Exterior · Walls" } },
+      ],
     },
 
     /* ---------------- BAUER ---------------- */

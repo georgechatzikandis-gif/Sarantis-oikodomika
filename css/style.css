@@ -1578,6 +1578,60 @@ html.has-modal, html.has-modal body { overflow: hidden; }
 .store2__badge .ord-en, html[lang="en"] .store2__badge .ord-el { display: none; }
 html[lang="en"] .store2__badge .ord-en { display: inline; }
 
+/* ---------- Floating contact button (WhatsApp / call) ---------- */
+.fab { position: fixed; right: 22px; bottom: 22px; z-index: 97; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.to-top { bottom: 96px; }
+.fab__btn {
+  position: relative; width: 62px; height: 62px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; color: #fff; background: #25d366;
+  box-shadow: 0 12px 30px rgba(37,211,102,.4), 0 6px 16px rgba(0,0,0,.35);
+  transition: transform .35s var(--ease), background .3s;
+}
+.fab__btn::before, .fab__btn::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366; animation: fabPulse 2.4s ease-out infinite; pointer-events: none; }
+.fab__btn::after { animation-delay: 1.2s; }
+.fab.was-used .fab__btn::before, .fab.was-used .fab__btn::after, .fab.is-open .fab__btn::before, .fab.is-open .fab__btn::after { animation: none; opacity: 0; }
+@keyframes fabPulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.7); opacity: 0; } }
+.fab__btn:hover { transform: scale(1.08); }
+.fab__btn:active { transform: scale(.92); }
+.fab__wa, .fab__x { position: absolute; display: grid; place-items: center; transition: transform .45s var(--ease), opacity .3s; }
+.fab__wa svg { width: 34px; height: 34px; }
+.fab__x svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+.fab__x { opacity: 0; transform: rotate(-90deg) scale(.5); }
+.fab.is-open .fab__btn { background: #0a0a0a; box-shadow: 0 10px 24px rgba(0,0,0,.4); }
+.fab.is-open .fab__wa { opacity: 0; transform: rotate(90deg) scale(.5); }
+.fab.is-open .fab__x { opacity: 1; transform: none; }
+.fab__menu { display: flex; flex-direction: column; gap: 10px; align-items: flex-end; pointer-events: none; }
+.fab.is-open .fab__menu { pointer-events: auto; }
+.fab__item {
+  display: flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px; border-radius: 40px;
+  background: var(--char); border: 1px solid var(--grey-800); color: var(--white); box-shadow: 0 12px 30px var(--shadow);
+  opacity: 0; transform: translateY(18px) scale(.9); transition: opacity .3s, transform .45s var(--ease), border-color .3s;
+  transition-delay: calc(var(--i) * 60ms);
+}
+.fab.is-open .fab__item { opacity: 1; transform: none; }
+.fab__item:hover { border-color: var(--yellow); }
+.fab__item b { display: block; font-size: 15px; line-height: 1.1; }
+.fab__item small { display: block; font-size: 12px; color: var(--grey-400); }
+.fab__ic { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.fab__item--wa .fab__ic { background: #25d366; color: #fff; }
+.fab__item--wa .fab__ic svg { width: 24px; height: 24px; }
+.fab__item--call .fab__ic { background: var(--yellow); color: #0a0a0a; }
+.fab__item--call .fab__ic svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; }
+.fab__hint {
+  position: absolute; right: 74px; bottom: 14px; white-space: nowrap; pointer-events: none;
+  padding: 9px 14px; border-radius: 10px; background: #fff; color: #0a0a0a; font-size: 13px; font-weight: 700;
+  box-shadow: 0 10px 24px rgba(0,0,0,.3); opacity: 0; transform: translateX(10px); transition: opacity .35s, transform .45s var(--ease);
+}
+.fab__hint::after { content: ""; position: absolute; right: -6px; top: 50%; margin-top: -6px; border: 6px solid transparent; border-right: 0; border-left-color: #fff; }
+.fab.show-hint:not(.is-open) .fab__hint { opacity: 1; transform: none; }
+@media (hover: hover) { .fab:not(.is-open) .fab__btn:hover + .fab__hint, .fab:not(.is-open):hover .fab__hint { opacity: 1; transform: none; } }
+@media (max-width: 900px) {
+  .fab { right: 14px; bottom: calc(86px + env(safe-area-inset-bottom)); }
+  .fab__btn { width: 56px; height: 56px; }
+  .to-top { bottom: calc(156px + env(safe-area-inset-bottom)) !important; right: 19px; }
+}
+.page-products .fab { bottom: 22px; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
@@ -1701,3 +1755,4 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
 
 .brand__text small { white-space: nowrap; }
 @media (max-width: 560px) { html[lang="en"] .brand__text small { font-size: 8.5px; letter-spacing: .14em; } }
+body:has(.fab.is-open) .to-top { opacity: 0 !important; pointer-events: none !important; }

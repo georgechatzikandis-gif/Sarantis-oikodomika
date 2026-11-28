@@ -1574,6 +1574,10 @@ html.has-modal, html.has-modal body { overflow: hidden; }
 }
 @media (max-width: 560px) { .store2__actions .btn { width: 100%; } }
 
+.store2__badge sup { font-size: .45em; vertical-align: super; margin-left: 1px; text-transform: none; }
+.store2__badge .ord-en, html[lang="en"] .store2__badge .ord-el { display: none; }
+html[lang="en"] .store2__badge .ord-en { display: inline; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

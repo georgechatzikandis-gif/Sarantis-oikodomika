@@ -6,7 +6,7 @@
   "use strict";
   // WhatsApp number in international format, digits only (30 = Greece).
   // If WhatsApp is on a mobile phone, put that number here, e.g. "3069XXXXXXXX".
-  const WHATSAPP = "302241092790";
+  const WHATSAPP = "306943421749";
   const PHONE = "+302241092790", PHONE_TXT = "22410 92790";
 
   const T = {
@@ -33,7 +33,7 @@
     wrap.innerHTML = `
       <div class="fab__menu" id="fabMenu" ${open ? "" : "inert"}>
         <a class="fab__item fab__item--wa" href="${waHref}" target="_blank" rel="noopener" style="--i:1">
-          <span class="fab__ic">${WA_ICON}</span><span><b>${t.wa}</b><small>${t.waSub}</small></span></a>
+          <span class="fab__ic">${WA_ICON}</span><span><b>${t.wa}</b><small>694 342 1749</small></span></a>
         <a class="fab__item fab__item--call" href="tel:${PHONE}" style="--i:0">
           <span class="fab__ic">${PHONE_ICON}</span><span><b>${t.call}</b><small>${PHONE_TXT}</small></span></a>
       </div>

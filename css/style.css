@@ -1536,6 +1536,44 @@ html.has-modal, html.has-modal body { overflow: hidden; }
 .featured--first { margin-top: 0; }
 .featured__more { gap: 12px; flex-wrap: wrap; }
 
+
+/* ---------- Second store (Ialysos) ---------- */
+.store2 { background: var(--ink); overflow: hidden; overflow: clip; }
+.store2__grid { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: clamp(40px, 7vw, 100px); align-items: center; }
+.store2__media { position: relative; justify-self: center; width: 100%; max-width: 420px; }
+.store2__frame {
+  position: relative; aspect-ratio: 9 / 16; border-radius: 28px; overflow: hidden;
+  background: #000; border: 6px solid #1c1c1f;
+  box-shadow: 0 40px 80px var(--shadow), 0 0 0 1px var(--hair);
+  transform: rotate(-2.5deg); transition: transform .8s var(--ease);
+}
+.store2__media:hover .store2__frame { transform: rotate(0) scale(1.02); }
+.store2__frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.store2__badge {
+  position: absolute; right: -14px; top: 40px; padding: 14px 18px; border-radius: 12px;
+  background: var(--yellow); color: var(--onY); font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+  box-shadow: 0 16px 34px var(--shadow); animation: bob 5s ease-in-out infinite;
+}
+.store2__badge b { display: block; font-size: 34px; line-height: 1; letter-spacing: 0; }
+.store2__text .lead { margin: 22px 0 0; }
+.store2__list { list-style: none; margin: 30px 0 0; padding: 0; display: grid; gap: 14px; }
+.store2__list li { display: flex; gap: 16px; align-items: flex-start; padding: 16px 18px; border-radius: 12px; background: var(--char); border: 1px solid var(--grey-800); transition: border-color .35s, transform .4s var(--ease); }
+.store2__list li:hover { border-color: var(--yellow); transform: translateX(6px); }
+.store2__ic { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--yellow); }
+.store2__ic svg { width: 24px; height: 24px; fill: none; stroke: #0a0a0a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.store2__list h3 { margin: 2px 0 4px; color: var(--white); font-size: 18px; font-weight: 800; }
+.store2__list p { margin: 0; color: var(--grey-400); font-size: 15px; line-height: 1.5; }
+.store2__addr { display: flex; gap: 14px; align-items: center; margin-top: 28px; }
+.store2__addr svg { flex: none; width: 28px; height: 28px; fill: none; stroke: var(--yellow); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; animation: pinBounce 2.6s var(--ease) infinite; }
+.store2__addr strong { display: block; color: var(--white); font-size: 18px; }
+.store2__actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+@media (max-width: 900px) {
+  .store2__grid { grid-template-columns: 1fr; }
+  .store2__media { max-width: 320px; }
+  .store2__badge { right: -8px; }
+}
+@media (max-width: 560px) { .store2__actions .btn { width: 100%; } }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

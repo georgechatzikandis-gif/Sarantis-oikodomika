@@ -769,6 +769,15 @@
   /* ---------- Year ---------- */
   $("#year").textContent = new Date().getFullYear();
 
+  /* ---------- Second store video: plays only while visible ---------- */
+  const s2v = $("#store2Video");
+  if (s2v) {
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !reduceMotion) { const r = s2v.play(); if (r && r.catch) r.catch(() => {}); }
+      else s2v.pause();
+    }, { threshold: 0.25 }).observe(s2v);
+  }
+
   /* ---------- Tools section (RAIDER / CAT) ---------- */
   const tGrid = $("#toolsGrid");
   if (tGrid && window.SarCatalog) {

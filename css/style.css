@@ -1756,3 +1756,5 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
 .brand__text small { white-space: nowrap; }
 @media (max-width: 560px) { html[lang="en"] .brand__text small { font-size: 8.5px; letter-spacing: .14em; } }
 body:has(.fab.is-open) .to-top { opacity: 0 !important; pointer-events: none !important; }
+.fab { pointer-events: none; }
+.fab__btn { pointer-events: auto; }

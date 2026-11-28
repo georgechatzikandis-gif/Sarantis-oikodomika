@@ -446,6 +446,22 @@ window.SAR_DATA = {
       specs: [],
     },
     {
+      id: "cat-dx2130", brand: "cat", name: "CAT DX2130 Περιστροφικό πιστολέτο", nameEn: "CAT DX2130 Rotary hammer", img: "assets/products/cat-dx2130.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Ηλεκτρικό περιστροφικό πιστολέτο SDS για τρυπήματα και σκαψίματα σε μπετόν, τούβλο και πέτρα.", en: "Corded SDS rotary hammer for drilling and chiselling in concrete, brick and stone." },
+      feats: { el: ["Επιλογέας λειτουργιών: τρυπάνι, κρουστικό, σκαπτικό", "Βοηθητική λαβή με οδηγό βάθους", "Εργονομική λαβή με αντιολισθητική επένδυση"], en: ["Mode selector: drill, hammer drill, chisel", "Auxiliary handle with depth guide", "Ergonomic handle with non-slip grip"] },
+      specs: [],
+    },
+    {
+      id: "cat-dx2010", brand: "cat", name: "CAT DX2010 Κατεδαφιστικό πιστολέτο", nameEn: "CAT DX2010 Demolition hammer", img: "assets/products/cat-dx2010.jpg", photo: true,
+      url: "https://www.cattools.eu",
+      cat: { el: "Ηλεκτρικά εργαλεία", en: "Power tools" },
+      desc: { el: "Ηλεκτρικό κατεδαφιστικό πιστολέτο για σκαψίματα, καθαιρέσεις και ξήλωμα πλακιδίων.", en: "Corded demolition hammer for chiselling, breaking and removing tiles." },
+      feats: { el: ["Ισχυρή κρούση για σκάψιμο σε μπετόν και τοιχοποιία", "Βοηθητική λαβή για σταθερό κράτημα", "Στιβαρή κατασκευή για εργοτάξιο"], en: ["Powerful impact for chiselling concrete and masonry", "Auxiliary handle for a firm grip", "Rugged build for the job site"] },
+      specs: [],
+    },
+    {
       id: "cat-dx15", brand: "cat", name: "CAT DX15 Κρουστικό δραπανοκατσάβιδο μπαταρίας", nameEn: "CAT DX15 Cordless hammer drill", img: "assets/products/cat-dx15.jpg", photo: true,
       url: "https://www.cattools.eu",
       cat: { el: "Εργαλεία μπαταρίας", en: "Cordless tools" },

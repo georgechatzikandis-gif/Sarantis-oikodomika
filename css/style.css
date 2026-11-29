@@ -1632,6 +1632,45 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
 }
 .page-products .fab { bottom: 22px; }
 
+
+/* ---------- Official partner (CAPAROL) ---------- */
+.official {
+  position: relative; display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(24px, 4vw, 56px);
+  margin: 0 auto clamp(50px, 7vw, 90px); padding: clamp(16px, 2vw, 22px); max-width: 1180px;
+  border-radius: 24px; background: var(--char); border: 1px solid var(--grey-800);
+  box-shadow: 0 40px 90px var(--shadow);
+}
+/* animated rainbow border in Caparol colours */
+.official {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--char), var(--char)) padding-box,
+    linear-gradient(90deg, #a020c8, #1fa3ee, #6cc83a, #ffd60a, #ff8c1a, #e8262b, #a020c8) border-box;
+  background-size: 100% 100%, 300% 100%;
+  animation: offBorder 8s linear infinite;
+}
+@keyframes offBorder { to { background-position: 0 0, 300% 0; } }
+.official__media { position: relative; overflow: hidden; border-radius: 16px; aspect-ratio: 3 / 2; }
+.official__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+.official:hover .official__media img { transform: scale(1.05); }
+.official__shine { position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.35) 50%, transparent 65%); transform: translateX(-120%); animation: offShine 5s ease-in-out 1s infinite; }
+@keyframes offShine { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+.official__text { padding: 10px clamp(6px, 2vw, 20px) 10px 0; }
+.official__badge {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 40px;
+  background: var(--yellow); color: #0a0a0a; font-size: 12px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(255,214,10,.35); animation: badgePulse 2.6s ease-in-out infinite;
+}
+.official__badge svg { width: 16px; height: 16px; fill: currentColor; }
+.official__name { margin: 18px 0 4px; font-size: clamp(40px, 5.5vw, 72px); font-weight: 900; line-height: .95; letter-spacing: -.01em; color: var(--white); }
+.official__tag { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase;
+  background: linear-gradient(90deg, #a020c8, #1fa3ee, #6cc83a, #ffd60a, #ff8c1a, #e8262b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.official__desc { margin: 16px 0 24px; color: var(--grey-400); font-size: 16px; line-height: 1.6; }
+@media (max-width: 860px) {
+  .official { grid-template-columns: 1fr; }
+  .official__text { padding: 4px 6px 8px; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

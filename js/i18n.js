@@ -160,6 +160,10 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Επίσημος συνεργάτης": "Official partner",
+    "Είμαστε επίσημος συνεργάτης της CAPAROL, με γνήσια χρώματα και συστήματα επιφανειών κορυφαίας γερμανικής ποιότητας.": "We are an official CAPAROL partner, with genuine paints and surface systems of top German quality.",
+    "Ρωτήστε μας για CAPAROL": "Ask us about CAPAROL",
+    "Λογότυπο CAPAROL": "CAPAROL logo",
     "Ιαλυσός": "Ialysos",
     "Το δεύτερο κατάστημά μας": "Our second store",
     "στην Ιαλυσό.": "in Ialysos.",

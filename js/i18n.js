@@ -160,6 +160,12 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Δάπεδα · Τοίχοι · Εξωτερικοί χώροι": "Floors · Walls · Outdoors",
+    "Ομορφύνετε": "Beautify",
+    "κάθε επιφάνεια.": "every surface.",
+    "Βινυλικά δάπεδα, πάνελ τοίχου, deck, εμποτισμένη ξυλεία, συνθετικά φυτά και μοκέτες από τη NEW PLAN.": "Vinyl flooring, wall panels, decking, treated timber, artificial plants and carpets from NEW PLAN.",
+    "Δείτε όλη τη συλλογή": "See the full collection",
+    "Δάπεδα": "Flooring",
     "Επίσημος συνεργάτης": "Official partner",
     "Είμαστε επίσημος συνεργάτης της CAPAROL, με γνήσια χρώματα και συστήματα επιφανειών κορυφαίας γερμανικής ποιότητας.": "We are an official CAPAROL partner, with genuine paints and surface systems of top German quality.",
     "Ρωτήστε μας για CAPAROL": "Ask us about CAPAROL",

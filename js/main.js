@@ -778,6 +778,17 @@
     }, { threshold: 0.25 }).observe(s2v);
   }
 
+  /* ---------- Floor, wall & outdoor section (NEW PLAN) ---------- */
+  const dGrid = $("#decorGrid");
+  if (dGrid && window.SarCatalog) {
+    window.SarCatalog.mount({ grid: dGrid, filter: "all", limit: 8, brands: ["newplan"] });
+    new IntersectionObserver(([e], obs) => {
+      if (!e.isIntersecting) return;
+      obs.disconnect();
+      if (!reduceMotion) { dGrid.classList.remove("is-animating"); void dGrid.offsetWidth; dGrid.classList.add("is-animating"); }
+    }, { threshold: 0.12 }).observe(dGrid);
+  }
+
   /* ---------- Tools section (RAIDER / CAT) ---------- */
   const tGrid = $("#toolsGrid");
   if (tGrid && window.SarCatalog) {
@@ -792,7 +803,7 @@
   /* ---------- Featured products (homepage) ---------- */
   const fGrid = $("#featuredGrid");
   if (fGrid && window.SarCatalog) {
-    window.SarCatalog.mount({ grid: fGrid, tabs: $("#featuredTabs"), filter: "all", limit: 8, exclude: ["raider", "cat"] });
+    window.SarCatalog.mount({ grid: fGrid, tabs: $("#featuredTabs"), filter: "all", limit: 8, exclude: ["raider", "cat", "newplan"] });
     // cards fly in the first time the grid scrolls into view
     new IntersectionObserver(([e], obs) => {
       if (!e.isIntersecting) return;

@@ -1671,6 +1671,11 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
   .official__text { padding: 4px 6px 8px; }
 }
 
+/* ---------- Floor, wall & outdoor section ---------- */
+.decor { background: linear-gradient(180deg, var(--ink), var(--black)); }
+.decor__sub { margin: 16px 0 0; max-width: 60ch; color: var(--grey-400); font-size: 17px; }
+.decor .pcard[style*="#8a6a55"] .pcard__brand { color: #fff; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

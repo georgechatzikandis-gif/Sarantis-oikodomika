@@ -11,9 +11,9 @@
 
   const T = {
     el: { all: "ΠΡΟΪΟΝΤΑ", allTag: "Επιλεγμένα προϊόντα από τις εταιρείες που εμπιστευόμαστε. Πατήστε σε ένα προϊόν για λεπτομέρειες.",
-          site: "Επίσημο site", inStore: "Διαθέσιμα στο κατάστημα", title: (b) => `${b} | Σαράντης Οικοδομικά Υλικά`, titleAll: "Προϊόντα | Σαράντης Οικοδομικά Υλικά" },
+          site: "Επίσημο site", inStore: "Διαθέσιμα στο κατάστημα", title: (b) => `${b} Ρόδος | Σαράντης Οικοδομικά Υλικά Κρεμαστή`, titleAll: "Προϊόντα Οικοδομικών Υλικών Ρόδος | Σαράντης – ISOMAT, VITEX, KNAUF, CAT" },
     en: { all: "PRODUCTS", allTag: "Selected products from the brands we trust. Tap a product for details.",
-          site: "Official site", inStore: "Available in store", title: (b) => `${b} | Sarantis Building Materials`, titleAll: "Products | Sarantis Building Materials" },
+          site: "Official site", inStore: "Available in store", title: (b) => `${b} Rhodes | Sarantis Building Materials`, titleAll: "Building Materials Products Rhodes | Sarantis" },
   };
   const lg = () => (root.lang === "en" ? "en" : "el");
   const params = new URLSearchParams(location.search);
@@ -54,6 +54,13 @@
     if (animate && !reduce) { hero.classList.remove("is-switch"); void hero.offsetWidth; hero.classList.add("is-switch"); }
   }
 
+  function setMeta(text) {
+    const m = document.querySelector('meta[name="description"]'); if (m && text) m.setAttribute("content", text);
+    const c = document.querySelector('link[rel="canonical"]');
+    if (c) { const q = new URLSearchParams(); if (group) q.set("group", group); else if (brand !== "all") q.set("brand", brand);
+      const qs = q.toString(); c.setAttribute("href", "https://sarantis-oikodomika.pages.dev/products.html" + (qs ? "?" + qs : "")); }
+  }
+  document.addEventListener("langchange", () => setTimeout(() => setMeta(document.getElementById("bheroTag").textContent + (lg() === "en" ? " – Sarantis Building Materials, Rhodes." : " – Σαράντης Οικοδομικά Υλικά, Κρεμαστή Ρόδου.")), 0));
   let lastCount = 0;
   const cat = C.mount({
     grid: $("#catalogGrid"), tabs: $("#brandTabs"), filter: brand, group,
@@ -61,6 +68,7 @@
       const changed = key !== brand;
       brand = key; lastCount = count;
       paintHero(key, count, changed);
+      setMeta($("#bheroTag").textContent + (lg() === "en" ? " – Sarantis Building Materials, Rhodes." : " – Σαράντης Οικοδομικά Υλικά, Κρεμαστή Ρόδου."));
       const q = new URLSearchParams();
       if (group) q.set("group", group);
       if (key !== "all") q.set("brand", key);

@@ -215,12 +215,12 @@
 
   const META = {
     el: {
-      title: "Σαράντης | Οικοδομικά Υλικά",
-      desc: "Σαράντης Οικοδομικά Υλικά — τσιμέντα, χρώματα, μονωτικά, πλέγματα, εργαλεία και ό,τι χρειάζεται το έργο σας. Από το 2007.",
+      title: "Σαράντης Οικοδομικά Υλικά Ρόδος | Κρεμαστή & Ιαλυσός",
+      desc: "Οικοδομικά υλικά στη Ρόδο από το 2007: τσιμέντα, κονιάματα, χρώματα, μονωτικά, στεγανωτικά, γυψοσανίδες, τούβλα, κόλλες πλακιδίων, εργαλεία και μπαταρίες. Καταστήματα σε Κρεμαστή και Ιαλυσό, παράδοση στο έργο σας. ☎ 22410 92790",
     },
     en: {
-      title: "Sarantis | Building Materials in Rhodes",
-      desc: "Sarantis Building Materials in Kremasti, Rhodes — cement, paints, insulation, mesh, tools and everything your project needs. Since 2007.",
+      title: "Sarantis Building Materials Rhodes | Kremasti & Ialysos",
+      desc: "Building materials store in Rhodes, Greece since 2007: cement, mortars, paints, insulation, waterproofing, plasterboard, bricks, tile adhesives, power tools and taps. Stores in Kremasti and Ialysos with delivery to your site.",
     },
   };
 

@@ -22,7 +22,7 @@ window.SAR_DATA = {
       tag: { el: "Γυψοσανίδες & συστήματα ξηράς δόμησης", en: "Plasterboard & drywall systems" },
     },
     vechro: {
-      name: "VECHRO", color: "#56b947", img: "assets/products/vechro-smaltoplast-extra.jpg", site: "https://www.vechro.gr",
+      name: "VECHRO", color: "#56b947", img: "assets/partners/vechro.jpg", site: "https://www.vechro.gr",
       tag: { el: "Οικολογικά χρώματα εσωτερικών & εξωτερικών χώρων", en: "Eco-friendly interior & exterior paints" },
     },
     raider: {

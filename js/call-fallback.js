@@ -5,9 +5,12 @@
    ========================================================= */
 (() => {
   "use strict";
-  const isComputer = () =>
-    window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
-    !("ontouchstart" in window) && !(navigator.maxTouchPoints > 0);
+  // Phones and tablets can call; everything else (desktops and laptops, even with a touch screen) is a computer.
+  const isComputer = () => {
+    const ua = navigator.userAgent || "";
+    const iPadOS = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+    return !(/Android|iPhone|iPad|iPod|Mobile|Tablet|Silk|Kindle|Opera Mini|IEMobile/i.test(ua) || iPadOS);
+  };
   const en = () => document.documentElement.lang === "en";
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const form = document.getElementById("contactForm");

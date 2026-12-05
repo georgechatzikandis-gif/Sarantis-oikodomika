@@ -49,7 +49,7 @@
     if (img.getAttribute("src") !== src) img.setAttribute("src", src);
     const ext = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
     $("#bheroMeta").innerHTML = (count ? `<span><b>${C.L[lg()].count(count)}</b></span>` : `<span><b>${t.inStore}</b></span>`) +
-      (b ? `<a href="${b.site}" target="_blank" rel="noopener">${t.site} ${b.name}${ext}</a>` : "");
+      (b && /^https?:/.test(b.site) ? `<a href="${b.site}" target="_blank" rel="noopener">${t.site} ${b.name}${ext}</a>` : "");
     document.title = b ? t.title(b.name) : t.titleAll;
     if (animate && !reduce) { hero.classList.remove("is-switch"); void hero.offsetWidth; hero.classList.add("is-switch"); }
   }

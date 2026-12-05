@@ -89,7 +89,7 @@
         <p>${esc(t.emptyText)}</p>
         <div class="pempty__actions">
           <a class="btn btn--yellow" href="tel:${PHONE}"><span>${t.call} · ${PHONE_TXT}</span>${ICON.phone}</a>
-          <a class="btn btn--ghost" href="${b.site}" target="_blank" rel="noopener"><span>${b.name}</span>${ICON.ext}</a>
+          ${/^https?:/.test(b.site) ? `<a class="btn btn--ghost" href="${b.site}" target="_blank" rel="noopener"><span>${b.name}</span>${ICON.ext}</a>` : ""}
         </div>
       </div>
     </div>`;
@@ -244,7 +244,7 @@
           <a class="btn btn--yellow" href="tel:${PHONE}"><span>${t.askPrice} · ${PHONE_TXT}</span>${ICON.phone}</a>
           <a class="btn btn--ghost" href="${mailHref}"><span>${t.email}</span>${ICON.mail}</a>
         </div>
-        <a class="pmodal__ext" href="${p.url}" target="_blank" rel="noopener">${t.site} (${b.name})${ICON.ext}</a>
+        ${/^https?:/.test(p.url) ? `<a class="pmodal__ext" href="${p.url}" target="_blank" rel="noopener">${t.site} (${b.name})${ICON.ext}</a>` : ""}
       </div>`;
     c.classList.remove("is-next", "is-prev", "is-in");
     void c.offsetWidth;

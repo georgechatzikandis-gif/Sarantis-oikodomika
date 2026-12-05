@@ -1807,3 +1807,10 @@ body:has(.fab.is-open) .to-top { opacity: 0 !important; pointer-events: none !im
 .pmodal__media--photo { background: #0d0d0e; padding: 0; }
 .pmodal__media--photo img { width: 100%; height: auto; max-height: 72vh; object-fit: contain; padding: 0; }
 @media (max-width: 820px) { .pmodal__media--photo { aspect-ratio: auto; } .pmodal__media--photo img { max-height: 46vh; } }
+
+/* floating call button (landline only) */
+.fab--call .fab__btn { background: var(--yellow); color: #0a0a0a; box-shadow: 0 12px 30px rgba(255,214,10,.35), 0 6px 16px rgba(0,0,0,.35); }
+.fab--call .fab__btn::before, .fab--call .fab__btn::after { border-color: var(--yellow); }
+.fab__phone { display: grid; place-items: center; }
+.fab__phone svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; animation: ring 3.2s ease-in-out infinite; }
+.fab--call .fab__btn:hover .fab__phone svg { animation-duration: .9s; }

@@ -66,7 +66,21 @@
     </article>`;
   }
 
-  function emptyHTML(brandKey) {
+  function emptyHTML(brandKey, groupKey) {
+    const g = groupKey && DATA.groups && DATA.groups[groupKey];
+    if (g || !DATA.brands[brandKey]) {
+      const t = tr(), name = g ? g[lang()] : "";
+      return `<div class="pempty" style="--bc:var(--yellow)">
+      <img src="${g ? g.img : "assets/bg/storefront.jpg"}" alt="" loading="lazy">
+      <div>
+        <h3>${esc(lang() === "en" ? `${name}: available in store` : `${name}: διαθέσιμα στο κατάστημα`)}</h3>
+        <p>${esc(lang() === "en" ? "We stock a wide range in this category. Call us or visit the store for availability and prices." : "Έχουμε μεγάλη γκάμα σε αυτή την κατηγορία. Καλέστε μας ή περάστε από το κατάστημα για διαθεσιμότητα και τιμές.")}</p>
+        <div class="pempty__actions">
+          <a class="btn btn--yellow" href="tel:${PHONE}"><span>${t.call} · ${PHONE_TXT}</span>${ICON.phone}</a>
+        </div>
+      </div>
+    </div>`;
+    }
     const b = DATA.brands[brandKey], t = tr();
     return `<div class="pempty" style="--bc:${b.color}">
       <img src="${b.img}" alt="${b.name}" loading="lazy">
@@ -82,16 +96,21 @@
   }
 
   /* A grid that can be filtered by brand */
-  function mount({ grid, tabs, filter = "all", limit = 0, onFilter, brands = null, exclude = null }) {
-    let current = filter, list = [];
+  function mount({ grid, tabs, filter = "all", limit = 0, onFilter, brands = null, exclude = null, group = null }) {
+    let current = filter, list = [], curGroup = group;
+    const inGroup = (p) => {
+      const g = curGroup && DATA.groups && DATA.groups[curGroup];
+      if (!g) return true;
+      return (g.ids && g.ids.includes(p.id)) || (g.brands && g.brands.includes(p.brand));
+    };
     const products = () => DATA.products.filter((p) =>
       (!brands || brands.includes(p.brand)) && (!exclude || !exclude.includes(p.brand)) &&
-      (current === "all" || p.brand === current));
+      inGroup(p) && (current === "all" || p.brand === current));
 
     function paint(animate) {
       list = products();
       const shown = limit ? list.slice(0, limit) : list;
-      grid.innerHTML = shown.length ? shown.map(cardHTML).join("") : emptyHTML(current);
+      grid.innerHTML = shown.length ? shown.map(cardHTML).join("") : emptyHTML(current, curGroup);
       grid.classList.toggle("is-empty", !shown.length);
       if (animate && !reduce) {
         grid.classList.remove("is-animating"); void grid.offsetWidth; grid.classList.add("is-animating");
@@ -151,7 +170,8 @@
     }
     document.addEventListener("langchange", () => { paint(false); if (modal && !modal.hidden) renderModal(); });
     paint(false);
-    return { setFilter, get filter() { return current; } };
+    return { setFilter, get filter() { return current; }, get group() { return curGroup; },
+      setGroup(g) { curGroup = g; paint(true); } };
   }
 
   /* ---------- product details window ---------- */

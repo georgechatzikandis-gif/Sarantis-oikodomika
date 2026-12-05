@@ -160,6 +160,7 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Δείτε προϊόντα": "See products",
     "Δάπεδα · Τοίχοι · Εξωτερικοί χώροι": "Floors · Walls · Outdoors",
     "Ομορφύνετε": "Beautify",
     "κάθε επιφάνεια.": "every surface.",

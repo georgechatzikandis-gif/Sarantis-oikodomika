@@ -576,3 +576,19 @@ window.SAR_DATA = {
     },
   ],
 };
+
+/* ---------- product categories used by the 8 cards on the homepage ---------- */
+window.SAR_DATA.groups = {
+  cement: { el: "Τσιμέντα & Κονιάματα", en: "Cement & Mortars", img: "assets/bg/mitre-saws.jpg",
+    ids: ["ecoflex-gel", "kapa-11", "ak-t35", "kapa-flex", "monokapa-flex"] },
+  paints: { el: "Χρώματα & Βερνίκια", en: "Paints & Varnishes", img: "assets/bg/screwdrivers.jpg",
+    ids: ["vitex-classic", "acrylan-max", "acrylan", "acrylan-elastic", "smaltoplast-extra", "smaltoplast-silk", "smaltoplast-kitchen-bath", "smaltoplast-acrylic", "pro-fiber-elastic"] },
+  insulation: { el: "Μονωτικά & Στεγανωτικά", en: "Insulation & Waterproofing", img: "assets/bg/isoflex.jpg",
+    ids: ["isoflex-pua-590", "isoflex-pu-500", "primer-pu-100", "monoflex-nano-hybrid", "acrylan-elastic", "pro-fiber-elastic", "ecoflex-gel", "kapa-11", "ak-t35"] },
+  mesh: { el: "Πλέγματα & Δίχτυα", en: "Mesh & Netting", img: "assets/bg/chains.jpg", ids: [] },
+  tools: { el: "Εργαλεία", en: "Tools", img: "assets/partners/cat.jpg", brands: ["cat", "raider"] },
+  steel: { el: "Σίδηρος & Δομικά", en: "Steel & Structural", img: "assets/bg/chains.jpg", ids: [] },
+  tiles: { el: "Πλακίδια & Κόλλες", en: "Tiles & Adhesives", img: "assets/bg/cat-saws.jpg",
+    ids: ["ak-20", "ak-22", "ak-24", "ak-t35", "kapagrip"] },
+  plumbing: { el: "Υδραυλικά", en: "Plumbing", img: "assets/bg/storefront.jpg", ids: [] },
+};

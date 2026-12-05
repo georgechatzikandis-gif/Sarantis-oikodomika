@@ -19,6 +19,8 @@
   const params = new URLSearchParams(location.search);
   let brand = params.get("brand");
   if (!brand || !(brand in D.brands)) brand = "all";
+  let group = params.get("group");
+  if (!group || !D.groups || !(group in D.groups)) group = null;
 
   /* ---------- hero ---------- */
   const hero = $("#bhero");
@@ -26,6 +28,19 @@
   function paintHero(key, count, animate) {
     const t = T[lg()];
     const b = key === "all" ? null : D.brands[key];
+    const g = group ? D.groups[group] : null;
+    hero.classList.toggle("is-group", !!g && !b);
+    if (g && !b) {
+      { let i = 0; $("#bheroName").innerHTML = g[lg()].toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(" ")
+        .map((w) => `<span class="bw">${[...w].map((c) => `<span style="--i:${i++}">${c}</span>`).join("")}</span>`).join(" "); }
+      $("#bheroTag").textContent = lg() === "en" ? "Products in this category, from the brands we trust." : "Τα προϊόντα της κατηγορίας από τις εταιρείες που εμπιστευόμαστε.";
+      const img = $("#bheroImg"); if (img.getAttribute("src") !== g.img) img.setAttribute("src", g.img);
+      hero.style.setProperty("--bc", "var(--yellow)");
+      $("#bheroMeta").innerHTML = count ? `<span><b>${C.L[lg()].count(count)}</b></span>` : `<span><b>${t.inStore}</b></span>`;
+      document.title = t.title(g[lg()]);
+      if (animate && !reduce) { hero.classList.remove("is-switch"); void hero.offsetWidth; hero.classList.add("is-switch"); }
+      return;
+    }
     $("#bheroName").innerHTML = letters(b ? b.name : t.all);
     $("#bheroTag").textContent = b ? b.tag[lg()] : t.allTag;
     hero.style.setProperty("--bc", b ? b.color : "var(--yellow)");
@@ -41,17 +56,29 @@
 
   let lastCount = 0;
   const cat = C.mount({
-    grid: $("#catalogGrid"), tabs: $("#brandTabs"), filter: brand,
+    grid: $("#catalogGrid"), tabs: $("#brandTabs"), filter: brand, group,
     onFilter: (key, count) => {
       const changed = key !== brand;
       brand = key; lastCount = count;
       paintHero(key, count, changed);
-      const url = key === "all" ? location.pathname : `${location.pathname}?brand=${key}`;
-      history.replaceState(null, "", url + (params.get("lang") ? (key === "all" ? "?" : "&") + "lang=" + params.get("lang") : ""));
+      const q = new URLSearchParams();
+      if (group) q.set("group", group);
+      if (key !== "all") q.set("brand", key);
+      if (params.get("lang")) q.set("lang", params.get("lang"));
+      const qs = q.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
       if (changed) window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
     },
   });
   document.addEventListener("langchange", () => paintHero(brand, lastCount, false));
+  // picking a brand tab leaves the category view and shows that brand's full range
+  $("#brandTabs").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-filter]");
+    if (!t || !group) return;
+    group = null;
+    if (t.dataset.filter === cat.filter) cat.setGroup(null);
+    else { cat.setGroup(null); }
+  }, true);
 
   /* ---------- theme toggle ---------- */
   const tBtn = $("#themeToggle");

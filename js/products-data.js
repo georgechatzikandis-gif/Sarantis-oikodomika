@@ -37,13 +37,9 @@ window.SAR_DATA = {
       name: "NEW PLAN", color: "#8a6a55", img: "assets/products/full/np-lvt-brown-oak.jpg", site: "https://www.newplan.gr",
       tag: { el: "Δάπεδα, πάνελ τοίχου, deck & ξυλεία", en: "Flooring, wall panels, decking & timber" },
     },
-    elemis: {
-      name: "ELEMIS", color: "#6b7280", img: "assets/products/elemis-valeria.jpg", site: "https://www.elemis.gr",
-      tag: { el: "Μπαταρίες μπάνιου & κουζίνας", en: "Bathroom & kitchen taps" },
-    },
-    poem: {
-      name: "POEM", color: "#6d1f5c", img: "assets/products/poem-basin.jpg", site: "tel:+302241092790",
-      tag: { el: "Ορειχάλκινες μπαταρίες – σειρά Prime", en: "Brass taps – Prime series" },
+    viospiral: {
+      name: "VIOSPIRAL", color: "#0a6fb7", img: "assets/products/elemis-valeria.jpg", site: "https://www.viospiral.gr",
+      tag: { el: "Υδραυλικά & μπαταρίες μπάνιου και κουζίνας", en: "Plumbing, bathroom & kitchen taps" },
     },
     kebe: {
       name: "KEBE", color: "#1f8a6e", img: "assets/partners/kebe.jpg", site: "https://www.kebe.gr",
@@ -738,41 +734,41 @@ window.SAR_DATA = {
       ],
     },
 
-    /* ---------------- TAPS: POEM & ELEMIS ---------------- */
+    /* ---------------- TAPS: VIOSPIRAL (POEM & ELEMIS) ---------------- */
     {
-      id: "poem-shower", brand: "poem", name: "POEM Prime Μπαταρία ντουζιέρας", nameEn: "POEM Prime shower mixer", img: "assets/products/poem-shower.jpg",
-      url: "tel:+302241092790",
+      id: "poem-shower", brand: "viospiral", name: "POEM Prime Μπαταρία ντουζιέρας", nameEn: "POEM Prime shower mixer", img: "assets/products/poem-shower.jpg",
+      url: "https://www.viospiral.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Ορειχάλκινη μπαταρία ντουζιέρας με τηλέφωνο και σπιράλ, της σειράς POEM Prime.", en: "Brass shower mixer with hand shower and hose, from the POEM Prime series." },
       feats: { el: ["Ορειχάλκινο σώμα", "Μονός χειριστής", "Με τηλέφωνο, σπιράλ και βάση"], en: ["Brass body", "Single lever", "With hand shower, hose and holder"] },
       specs: [],
     },
     {
-      id: "poem-bath", brand: "poem", name: "POEM Prime Μπαταρία λουτρού", nameEn: "POEM Prime bath mixer", img: "assets/products/poem-bath.jpg",
-      url: "tel:+302241092790",
+      id: "poem-bath", brand: "viospiral", name: "POEM Prime Μπαταρία λουτρού", nameEn: "POEM Prime bath mixer", img: "assets/products/poem-bath.jpg",
+      url: "https://www.viospiral.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Ορειχάλκινη μπαταρία λουτρού με εκτροπέα και τηλέφωνο, της σειράς POEM Prime.", en: "Brass bath mixer with diverter and hand shower, from the POEM Prime series." },
       feats: { el: ["Ορειχάλκινο σώμα", "Εκτροπέας λουτρού/ντους", "Με τηλέφωνο, σπιράλ και βάση"], en: ["Brass body", "Bath/shower diverter", "With hand shower, hose and holder"] },
       specs: [],
     },
     {
-      id: "poem-basin", brand: "poem", name: "POEM Prime Μπαταρία νιπτήρος", nameEn: "POEM Prime basin mixer", img: "assets/products/poem-basin.jpg",
-      url: "tel:+302241092790",
+      id: "poem-basin", brand: "viospiral", name: "POEM Prime Μπαταρία νιπτήρος", nameEn: "POEM Prime basin mixer", img: "assets/products/poem-basin.jpg",
+      url: "https://www.viospiral.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Ορειχάλκινη μπαταρία νιπτήρος μονού χειριστή, της σειράς POEM Prime.", en: "Single-lever brass basin mixer from the POEM Prime series." },
       feats: { el: ["Ορειχάλκινο σώμα", "Μονός χειριστής", "Για νιπτήρα μπάνιου"], en: ["Brass body", "Single lever", "For bathroom basins"] },
       specs: [],
     },
     {
-      id: "poem-kitchen", brand: "poem", name: "POEM Prime Μπαταρία πάγκου με βουρτσάκι", nameEn: "POEM Prime kitchen mixer with pull-out spray", img: "assets/products/poem-kitchen.jpg",
-      url: "tel:+302241092790",
+      id: "poem-kitchen", brand: "viospiral", name: "POEM Prime Μπαταρία πάγκου με βουρτσάκι", nameEn: "POEM Prime kitchen mixer with pull-out spray", img: "assets/products/poem-kitchen.jpg",
+      url: "https://www.viospiral.gr",
       cat: { el: "Μπαταρίες κουζίνας", en: "Kitchen taps" },
       desc: { el: "Ορειχάλκινη μπαταρία πάγκου κουζίνας με αποσπώμενο βουρτσάκι, της σειράς POEM Prime.", en: "Brass kitchen mixer with pull-out spray, from the POEM Prime series." },
       feats: { el: ["Ορειχάλκινο σώμα", "Αποσπώμενο βουρτσάκι", "Μονός χειριστής"], en: ["Brass body", "Pull-out spray", "Single lever"] },
       specs: [],
     },
     {
-      id: "elemis-lorna-bath", brand: "elemis", name: "ELEMIS Lorna Μπαταρία λουτρού", nameEn: "ELEMIS Lorna bath mixer", img: "assets/products/elemis-lorna-bath.jpg",
+      id: "elemis-lorna-bath", brand: "viospiral", name: "ELEMIS Lorna Μπαταρία λουτρού", nameEn: "ELEMIS Lorna bath mixer", img: "assets/products/elemis-lorna-bath.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Μπαταρία λουτρού με τετράγωνο design, εκτροπέα και τηλέφωνο.", en: "Bath mixer with square design, diverter and hand shower." },
@@ -782,7 +778,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-lorna-basin", brand: "elemis", name: "ELEMIS Lorna Μπαταρία νιπτήρος", nameEn: "ELEMIS Lorna basin mixer", img: "assets/products/elemis-lorna-basin.jpg",
+      id: "elemis-lorna-basin", brand: "viospiral", name: "ELEMIS Lorna Μπαταρία νιπτήρος", nameEn: "ELEMIS Lorna basin mixer", img: "assets/products/elemis-lorna-basin.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Μπαταρία νιπτήρος μονού χειριστή με καθαρές γραμμές.", en: "Single-lever basin mixer with clean lines." },
@@ -792,7 +788,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-martina-bath", brand: "elemis", name: "ELEMIS Martina Μπαταρία λουτρού", nameEn: "ELEMIS Martina bath mixer", img: "assets/products/elemis-martina-bath.jpg",
+      id: "elemis-martina-bath", brand: "viospiral", name: "ELEMIS Martina Μπαταρία λουτρού", nameEn: "ELEMIS Martina bath mixer", img: "assets/products/elemis-martina-bath.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Μπαταρία λουτρού με τετράγωνο design, εκτροπέα και τηλέφωνο.", en: "Bath mixer with square design, diverter and hand shower." },
@@ -802,7 +798,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-martina-basin", brand: "elemis", name: "ELEMIS Martina Μπαταρία νιπτήρος", nameEn: "ELEMIS Martina basin mixer", img: "assets/products/elemis-martina-basin.jpg",
+      id: "elemis-martina-basin", brand: "viospiral", name: "ELEMIS Martina Μπαταρία νιπτήρος", nameEn: "ELEMIS Martina basin mixer", img: "assets/products/elemis-martina-basin.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Μπαταρία νιπτήρος μονού χειριστή με τετράγωνο design.", en: "Single-lever basin mixer with a square design." },
@@ -812,7 +808,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-galina", brand: "elemis", name: "ELEMIS Galina Μπαταρία νιπτήρος ψηλή", nameEn: "ELEMIS Galina tall basin mixer", img: "assets/products/elemis-galina.jpg",
+      id: "elemis-galina", brand: "viospiral", name: "ELEMIS Galina Μπαταρία νιπτήρος ψηλή", nameEn: "ELEMIS Galina tall basin mixer", img: "assets/products/elemis-galina.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες μπάνιου", en: "Bathroom taps" },
       desc: { el: "Ψηλή μπαταρία νιπτήρος για επιτραπέζιους νιπτήρες (bowl).", en: "Tall basin mixer for countertop (bowl) basins." },
@@ -822,7 +818,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-valeria", brand: "elemis", name: "ELEMIS Valeria Μπαταρία κουζίνας", nameEn: "ELEMIS Valeria kitchen mixer", img: "assets/products/elemis-valeria.jpg",
+      id: "elemis-valeria", brand: "viospiral", name: "ELEMIS Valeria Μπαταρία κουζίνας", nameEn: "ELEMIS Valeria kitchen mixer", img: "assets/products/elemis-valeria.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες κουζίνας", en: "Kitchen taps" },
       desc: { el: "Ψηλή ορειχάλκινη μπαταρία κουζίνας με περιστρεφόμενο ρουξούνι.", en: "Tall brass kitchen mixer with swivel spout." },
@@ -832,7 +828,7 @@ window.SAR_DATA = {
       ],
     },
     {
-      id: "elemis-futura", brand: "elemis", name: "Futura Μπαταρία κουζίνας με εύκαμπτο σωλήνα", nameEn: "Futura kitchen mixer with flexible spout", img: "assets/products/elemis-futura.jpg",
+      id: "elemis-futura", brand: "viospiral", name: "Futura Μπαταρία κουζίνας με εύκαμπτο σωλήνα", nameEn: "Futura kitchen mixer with flexible spout", img: "assets/products/elemis-futura.jpg",
       url: "https://www.elemis.gr",
       cat: { el: "Μπαταρίες κουζίνας", en: "Kitchen taps" },
       desc: { el: "Ψηλή μπαταρία κουζίνας με εύκαμπτο μαύρο ρουξούνι.", en: "Tall kitchen mixer with a flexible black spout." },
@@ -857,5 +853,5 @@ window.SAR_DATA.groups = {
   steel: { el: "Σίδηρος & Δομικά", en: "Steel & Structural", img: "assets/bg/chains.jpg", brands: ["kebe"] },
   tiles: { el: "Πλακίδια & Κόλλες", en: "Tiles & Adhesives", img: "assets/bg/cat-saws.jpg",
     ids: ["ak-20", "ak-22", "ak-24", "ak-t35", "kapagrip"] },
-  plumbing: { el: "Υδραυλικά", en: "Plumbing", img: "assets/bg/storefront.jpg", brands: ["elemis", "poem"] },
+  plumbing: { el: "Υδραυλικά", en: "Plumbing", img: "assets/bg/storefront.jpg", brands: ["viospiral"] },
 };

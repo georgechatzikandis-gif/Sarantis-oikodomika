@@ -163,7 +163,7 @@
     "Δάπεδα · Τοίχοι · Εξωτερικοί χώροι": "Floors · Walls · Outdoors",
     "Ομορφύνετε": "Beautify",
     "κάθε επιφάνεια.": "every surface.",
-    "Βινυλικά δάπεδα, πάνελ τοίχου, deck, εμποτισμένη ξυλεία, συνθετικά φυτά και μοκέτες από τη NEW PLAN.": "Vinyl flooring, wall panels, decking, treated timber, artificial plants and carpets from NEW PLAN.",
+    "Βινυλικά δάπεδα, πάνελ τοίχου, deck και εμποτισμένη ξυλεία από τη NEW PLAN.": "Vinyl flooring, wall panels, decking and treated timber from NEW PLAN.",
     "Δείτε όλη τη συλλογή": "See the full collection",
     "Δάπεδα": "Flooring",
     "Επίσημος συνεργάτης": "Official partner",

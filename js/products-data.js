@@ -651,6 +651,28 @@ window.SAR_DATA = {
         { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "20 kg", en: "20 kg" } },
       ],
     },
+    {
+      id: "knauf-board-type-a", brand: "knauf", name: "Knauf Γυψοσανίδα Απλή Type A 12,5mm", nameEn: "Knauf Standard Plasterboard Type A 12.5mm", img: "assets/products/knauf-board-type-a.jpg", full: "assets/products/full/knauf-board-type-a.jpg", photo: true,
+      url: "https://www.knauf.gr",
+      cat: { el: "Γυψοσανίδες", en: "Plasterboards" },
+      desc: { el: "Γυψοσανίδα για εσωτερικούς χώρους, για τοίχους, ψευδοροφές και επενδύσεις.", en: "Plasterboard for interior walls, ceilings and linings." },
+      feats: { el: ["Για εσωτερικούς χώρους", "Εύκολη επεξεργασία", "Ελάχιστες συστολοδιαστολές με τις αλλαγές του καιρού", "Άκαυστο υλικό", "Εύκαμπτη"], en: ["For interior use", "Easy to work with", "Minimal movement with changes in climate", "Non-combustible", "Flexible"] },
+      specs: [
+        { k: { el: "Τύπος", en: "Type" }, v: { el: "Α (απλή)", en: "A (standard)" } },
+        { k: { el: "Πάχος", en: "Thickness" }, v: { el: "12,5 mm", en: "12.5 mm" } },
+      ],
+    },
+    {
+      id: "knauf-guardex", brand: "knauf", name: "Knauf [GUARD]EX® 12,5mm", nameEn: "Knauf [GUARD]EX® 12.5mm", img: "assets/products/knauf-guardex.jpg", full: "assets/products/full/knauf-guardex.jpg", photo: true,
+      url: "https://www.knauf.gr",
+      cat: { el: "Γυψοσανίδες", en: "Plasterboards" },
+      desc: { el: "Σανίδα υποβάθρου για συστήματα εξωτερικής θερμομόνωσης και αεριζόμενες όψεις.", en: "Substrate board for external thermal insulation systems and ventilated façades." },
+      feats: { el: ["Αντοχή στην υγρασία", "Αντοχή στη μούχλα", "Άκαυστο υλικό, κατηγορίας αντίδρασης στη φωτιά Α1", "Διαπνέον – επιτρέπει τη διάχυση των υδρατμών"], en: ["Moisture resistant", "Mould resistant", "Non-combustible, fire reaction class A1", "Breathable – lets water vapour escape"] },
+      specs: [
+        { k: { el: "Χρήση", en: "Use" }, v: { el: "Εξωτερικοί χώροι · θερμοπρόσοψη, αεριζόμενες όψεις", en: "Exterior · ETICS, ventilated façades" } },
+        { k: { el: "Πάχος", en: "Thickness" }, v: { el: "12,5 mm", en: "12.5 mm" } },
+      ],
+    },
   ],
 };
 
@@ -661,7 +683,7 @@ window.SAR_DATA.groups = {
   paints: { el: "Χρώματα & Βερνίκια", en: "Paints & Varnishes", img: "assets/bg/screwdrivers.jpg",
     ids: ["vitex-classic", "acrylan-max", "acrylan", "acrylan-elastic", "smaltoplast-extra", "smaltoplast-silk", "smaltoplast-kitchen-bath", "smaltoplast-acrylic", "pro-fiber-elastic"] },
   insulation: { el: "Μονωτικά & Στεγανωτικά", en: "Insulation & Waterproofing", img: "assets/bg/isoflex.jpg",
-    ids: ["isoflex-pua-590", "isoflex-pu-500", "primer-pu-100", "monoflex-nano-hybrid", "acrylan-elastic", "pro-fiber-elastic", "ecoflex-gel", "kapa-11", "ak-t35"] },
+    ids: ["isoflex-pua-590", "isoflex-pu-500", "primer-pu-100", "monoflex-nano-hybrid", "acrylan-elastic", "pro-fiber-elastic", "ecoflex-gel", "kapa-11", "ak-t35", "knauf-guardex"] },
   mesh: { el: "Πλέγματα & Δίχτυα", en: "Mesh & Netting", img: "assets/bg/chains.jpg", ids: [] },
   tools: { el: "Εργαλεία", en: "Tools", img: "assets/partners/cat.jpg", brands: ["cat", "raider"] },
   steel: { el: "Σίδηρος & Δομικά", en: "Steel & Structural", img: "assets/bg/chains.jpg", ids: [] },

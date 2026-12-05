@@ -38,7 +38,7 @@ window.SAR_DATA = {
       tag: { el: "Δάπεδα, πάνελ τοίχου, deck & ξυλεία", en: "Flooring, wall panels, decking & timber" },
     },
     viospiral: {
-      name: "VIOSPIRAL", color: "#0a6fb7", img: "assets/products/elemis-valeria.jpg", site: "https://www.viospiral.gr",
+      name: "VIOSPIRAL", color: "#0a6fb7", img: "assets/partners/viospiral.jpg", site: "https://www.viospiral.gr",
       tag: { el: "Υδραυλικά & μπαταρίες μπάνιου και κουζίνας", en: "Plumbing, bathroom & kitchen taps" },
     },
     kebe: {

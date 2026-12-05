@@ -616,13 +616,48 @@ window.SAR_DATA = {
       feats: { el: ["Εμποτισμένη ξυλεία για εξωτερικούς χώρους", "Σχέδιο ρόμβος 12×12", "Διάσταση 180×180 cm"], en: ["Treated timber for outdoor use", "12×12 diamond pattern", "180×180 cm"] },
       specs: [],
     },
+
+    /* ---------------- KNAUF ---------------- */
+    {
+      id: "knauf-fill-finish-light", brand: "knauf", name: "Knauf Fill & Finish Light", img: "assets/products/knauf-fill-finish-light.jpg",
+      url: "https://www.knauf.gr",
+      cat: { el: "Υλικά γυψοσανίδας", en: "Drywall compounds" },
+      desc: { el: "Ετοιμόχρηστο υλικό γεμίσματος και σπατουλαρίσματος, χαμηλού βάρους με μεγάλη καλυπτικότητα.", en: "Ready-mixed lightweight filling and skimming compound with high coverage." },
+      feats: { el: ["Ετοιμόχρηστο – χωρίς ανάμειξη", "Χαμηλού βάρους με μεγάλη καλυπτικότητα", "Για γέμισμα και σπατουλάρισμα", "Για επιφάνειες Q1–Q4"], en: ["Ready-mixed – no mixing needed", "Lightweight with high coverage", "For filling and skimming", "For Q1–Q4 surfaces"] },
+      specs: [
+        { k: { el: "Ποιότητα επιφάνειας", en: "Surface quality" }, v: { el: "Q1–Q4", en: "Q1–Q4" } },
+        { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "20 kg", en: "20 kg" } },
+      ],
+    },
+    {
+      id: "knauf-fugenfuller-leicht", brand: "knauf", name: "Knauf Fugenfüller Leicht", img: "assets/products/knauf-fugenfuller-leicht.jpg",
+      url: "https://www.knauf.gr",
+      cat: { el: "Υλικά γυψοσανίδας", en: "Drywall compounds" },
+      desc: { el: "Υλικό αρμολόγησης γυψοσανίδων με βάση το γύψο, σε σάκο, έτοιμο για ανάμειξη με νερό.", en: "Gypsum-based jointing compound for plasterboard, in powder form, ready to mix with water." },
+      feats: { el: ["Με βάση το γύψο", "Αναμιγνύεται εύκολα με νερό", "Κρεμώδης, ομοιογενής υφή", "Για αρμούς γυψοσανίδων"], en: ["Gypsum based", "Mixes easily with water", "Creamy, smooth texture", "For plasterboard joints"] },
+      specs: [
+        { k: { el: "Ποιότητα επιφάνειας", en: "Surface quality" }, v: { el: "Q1–Q2", en: "Q1–Q2" } },
+        { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "25 kg", en: "25 kg" } },
+      ],
+    },
+    {
+      id: "knauf-super-finish", brand: "knauf", name: "Knauf Super Finish", img: "assets/products/knauf-super-finish.jpg",
+      url: "https://www.knauf.gr",
+      cat: { el: "Υλικά γυψοσανίδας", en: "Drywall compounds" },
+      desc: { el: "Ετοιμόχρηστο υλικό αρμολόγησης και φινιρίσματος για άμεση εφαρμογή, με μοναδική επεξεργασιμότητα.", en: "Ready-mixed jointing and finishing compound for immediate use, with outstanding workability." },
+      feats: { el: ["Ετοιμόχρηστο, προς άμεση εφαρμογή", "Μοναδική επεξεργασιμότητα", "Στρώνεται στην επιφάνεια με χαρακτηριστική ευκολία", "Επιφάνειες κορυφαίας επιπεδότητας Q2–Q4"], en: ["Ready to use straight away", "Outstanding workability", "Spreads remarkably easily", "Top-flatness surfaces, Q2–Q4"] },
+      specs: [
+        { k: { el: "Ποιότητα επιφάνειας", en: "Surface quality" }, v: { el: "Q2–Q4", en: "Q2–Q4" } },
+        { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "20 kg", en: "20 kg" } },
+      ],
+    },
   ],
 };
 
 /* ---------- product categories used by the 8 cards on the homepage ---------- */
 window.SAR_DATA.groups = {
   cement: { el: "Τσιμέντα & Κονιάματα", en: "Cement & Mortars", img: "assets/bg/mitre-saws.jpg",
-    ids: ["ecoflex-gel", "kapa-11", "ak-t35", "kapa-flex", "monokapa-flex"] },
+    ids: ["ecoflex-gel", "kapa-11", "ak-t35", "kapa-flex", "monokapa-flex", "knauf-fill-finish-light", "knauf-fugenfuller-leicht", "knauf-super-finish"] },
   paints: { el: "Χρώματα & Βερνίκια", en: "Paints & Varnishes", img: "assets/bg/screwdrivers.jpg",
     ids: ["vitex-classic", "acrylan-max", "acrylan", "acrylan-elastic", "smaltoplast-extra", "smaltoplast-silk", "smaltoplast-kitchen-bath", "smaltoplast-acrylic", "pro-fiber-elastic"] },
   insulation: { el: "Μονωτικά & Στεγανωτικά", en: "Insulation & Waterproofing", img: "assets/bg/isoflex.jpg",

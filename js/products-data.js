@@ -673,6 +673,62 @@ window.SAR_DATA = {
         { k: { el: "Πάχος", en: "Thickness" }, v: { el: "12,5 mm", en: "12.5 mm" } },
       ],
     },
+
+    /* ---------------- KEBE ---------------- */
+    {
+      id: "kebe-l-no3", brand: "kebe", name: "ΚΕΒΕ Τούβλο Λ Νο 3", nameEn: "KEBE Brick Λ No 3", img: "assets/products/kebe-l-no3.jpg",
+      url: "https://www.kebe.gr",
+      cat: { el: "Τούβλα & block", en: "Bricks & blocks" },
+      desc: { el: "Οριζόντιας διάτρησης τούβλο 9 cm για εσωτερικούς τοίχους και διαχωριστικά.", en: "9 cm horizontally perforated brick for interior walls and partitions." },
+      feats: { el: ["Για εσωτερικούς τοίχους και διαχωριστικά", "Ελαφρύ, εύκολο στο χτίσιμο", "Αυλακωτή επιφάνεια για καλή πρόσφυση σοβά"], en: ["For interior walls and partitions", "Light and easy to lay", "Grooved surface for good plaster adhesion"] },
+      specs: [
+        { k: { el: "Διαστάσεις", en: "Size" }, v: { el: "190 × 90 × 190 mm", en: "190 × 90 × 190 mm" } },
+        { k: { el: "Βάρος", en: "Weight" }, v: { el: "2,7 kg/τεμ.", en: "2.7 kg/piece" } },
+        { k: { el: "Πάχος τοίχου", en: "Wall thickness" }, v: { el: "90 mm", en: "90 mm" } },
+        { k: { el: "Τεμάχια/m²", en: "Pieces/m²" }, v: { el: "25", en: "25" } },
+      ],
+    },
+    {
+      id: "kebe-emfanes-n180", brand: "kebe", name: "ΚΕΒΕ Τούβλο Εμφανές Ν 180", nameEn: "KEBE Facing Brick N 180", img: "assets/products/kebe-emfanes-n180.jpg",
+      url: "https://www.kebe.gr",
+      cat: { el: "Τούβλα & block", en: "Bricks & blocks" },
+      desc: { el: "Τούβλο 18 cm για εξωτερικούς και φέροντες τοίχους, με καλή θερμική συμπεριφορά.", en: "18 cm brick for exterior and load-bearing walls, with good thermal performance." },
+      feats: { el: ["Για εξωτερικούς τοίχους πάχους 18 cm", "Λιγότερα τεμάχια ανά m² – γρηγορότερο χτίσιμο", "Αυλακωτή επιφάνεια για καλή πρόσφυση σοβά"], en: ["For 18 cm exterior walls", "Fewer pieces per m² – faster building", "Grooved surface for good plaster adhesion"] },
+      specs: [
+        { k: { el: "Διαστάσεις", en: "Size" }, v: { el: "330 × 180 × 150 mm", en: "330 × 180 × 150 mm" } },
+        { k: { el: "Βάρος", en: "Weight" }, v: { el: "7,35 kg/τεμ.", en: "7.35 kg/piece" } },
+        { k: { el: "Πάχος τοίχου", en: "Wall thickness" }, v: { el: "180 mm", en: "180 mm" } },
+        { k: { el: "Τεμάχια/m²", en: "Pieces/m²" }, v: { el: "18", en: "18" } },
+      ],
+    },
+    {
+      id: "kebe-orthoblock-nk250", brand: "kebe", name: "ΚΕΒΕ ΟΡΘΟBLOCK ΝΚ250", nameEn: "KEBE ORTHOBLOCK NK250", img: "assets/products/kebe-orthoblock-nk250.jpg",
+      url: "https://www.kebe.gr",
+      cat: { el: "Τούβλα & block", en: "Bricks & blocks" },
+      desc: { el: "Κάθετης διάτρησης θερμομονωτικό block 25 cm για μονόστρωτη τοιχοποιία με υψηλή θερμο- και ηχομόνωση.", en: "25 cm vertically perforated insulating block for single-leaf masonry with high thermal and sound insulation." },
+      feats: { el: ["Μονόστρωτη τοιχοποιία 25 cm", "Ηχομόνωση 48 dB", "Γλωσσοφατνωτή σύνδεση – γρήγορο χτίσιμο"], en: ["Single-leaf 25 cm masonry", "Sound insulation 48 dB", "Tongue-and-groove joints – fast building"] },
+      specs: [
+        { k: { el: "Διαστάσεις", en: "Size" }, v: { el: "250 × 250 × 240 mm", en: "250 × 250 × 240 mm" } },
+        { k: { el: "Βάρος", en: "Weight" }, v: { el: "11,4 kg/τεμ.", en: "11.4 kg/piece" } },
+        { k: { el: "Πάχος τοίχου", en: "Wall thickness" }, v: { el: "250 mm", en: "250 mm" } },
+        { k: { el: "Τεμάχια/m²", en: "Pieces/m²" }, v: { el: "16", en: "16" } },
+        { k: { el: "Ηχομόνωση", en: "Sound insulation" }, v: { el: "48 dB", en: "48 dB" } },
+      ],
+    },
+    {
+      id: "kebe-orthoblock-nk250-plus", brand: "kebe", name: "ΚΕΒΕ ΟΡΘΟBLOCK ΝΚ250 PLUS", nameEn: "KEBE ORTHOBLOCK NK250 PLUS", img: "assets/products/kebe-orthoblock-nk250-plus.jpg",
+      url: "https://www.kebe.gr",
+      cat: { el: "Τούβλα & block", en: "Bricks & blocks" },
+      desc: { el: "Θερμομονωτικό block 25 cm με τις οπές γεμάτες διογκωμένο υλικό, για ακόμα καλύτερη θερμο- και ηχομόνωση.", en: "25 cm insulating block with cavities filled with expanded material, for even better thermal and sound insulation." },
+      feats: { el: ["Οπές γεμάτες με θερμομονωτικό υλικό", "Ηχομόνωση 50 dB", "Μονόστρωτη τοιχοποιία χωρίς επιπλέον μόνωση"], en: ["Cavities filled with insulating material", "Sound insulation 50 dB", "Single-leaf masonry without extra insulation"] },
+      specs: [
+        { k: { el: "Διαστάσεις", en: "Size" }, v: { el: "250 × 250 × 240 mm", en: "250 × 250 × 240 mm" } },
+        { k: { el: "Βάρος", en: "Weight" }, v: { el: "10,65 kg/τεμ.", en: "10.65 kg/piece" } },
+        { k: { el: "Πάχος τοίχου", en: "Wall thickness" }, v: { el: "250 mm", en: "250 mm" } },
+        { k: { el: "Τεμάχια/m²", en: "Pieces/m²" }, v: { el: "16", en: "16" } },
+        { k: { el: "Ηχομόνωση", en: "Sound insulation" }, v: { el: "50 dB", en: "50 dB" } },
+      ],
+    },
   ],
 };
 
@@ -686,7 +742,7 @@ window.SAR_DATA.groups = {
     ids: ["isoflex-pua-590", "isoflex-pu-500", "primer-pu-100", "monoflex-nano-hybrid", "acrylan-elastic", "pro-fiber-elastic", "ecoflex-gel", "kapa-11", "ak-t35", "knauf-guardex"] },
   mesh: { el: "Πλέγματα & Δίχτυα", en: "Mesh & Netting", img: "assets/bg/chains.jpg", ids: [] },
   tools: { el: "Εργαλεία", en: "Tools", img: "assets/partners/cat.jpg", brands: ["cat", "raider"] },
-  steel: { el: "Σίδηρος & Δομικά", en: "Steel & Structural", img: "assets/bg/chains.jpg", ids: [] },
+  steel: { el: "Σίδηρος & Δομικά", en: "Steel & Structural", img: "assets/bg/chains.jpg", brands: ["kebe"] },
   tiles: { el: "Πλακίδια & Κόλλες", en: "Tiles & Adhesives", img: "assets/bg/cat-saws.jpg",
     ids: ["ak-20", "ak-22", "ak-24", "ak-t35", "kapagrip"] },
   plumbing: { el: "Υδραυλικά", en: "Plumbing", img: "assets/bg/storefront.jpg", ids: [] },

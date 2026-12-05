@@ -141,6 +141,22 @@ window.SAR_DATA = {
       ],
     },
     {
+      id: "ak-t35", brand: "isomat", name: "ISOMAT AK-T35", img: "assets/products/isomat-ak-t35.jpg",
+      url: "https://www.isomat.gr/product/isomat-ak-t35/",
+      cat: { el: "Θερμοπρόσοψη", en: "External insulation (ETICS)" },
+      desc: { el: "Ινοπλισμένη, ρητινούχα κόλλα θερμομονωτικών πλακών. Ιδανική για συγκόλληση πλακών πολυστερίνης σε τσιμεντοειδή υποστρώματα.",
+              en: "Fibre-reinforced, polymer-modified adhesive for thermal insulation boards. Ideal for bonding polystyrene boards to cementitious substrates." },
+      feats: {
+        el: ["Συγκόλληση πλακών πολυστερίνης σε τσιμεντοειδή υποστρώματα", "Και ως οπλισμένο κονίαμα με υαλόπλεγμα πάνω στις θερμομονωτικές πλάκες", "Ιδανικό υπόστρωμα για το τελικό επίχρισμα"],
+        en: ["Bonds polystyrene boards to cementitious substrates", "Also as a reinforced mortar with fibreglass mesh over the insulation boards", "Ideal substrate for the final render coat"],
+      },
+      specs: [
+        { k: { el: "Απόχρωση", en: "Colour" }, v: { el: "Γκρι (λεπτόκοκκη), λευκή", en: "Grey (fine-grained), white" } },
+        { k: { el: "Κατανάλωση", en: "Consumption" }, v: { el: "Ως κόλλα: 3,0–4,0 kg/m² · Ως οπλισμένο κονίαμα: ≈ 1,5 kg/m²/mm", en: "As adhesive: 3.0–4.0 kg/m² · As reinforced mortar: ≈ 1.5 kg/m²/mm" } },
+        { k: { el: "Συσκευασία", en: "Packaging" }, v: { el: "Γκρι (λεπτόκοκκη): 25 kg · Λευκή: 25 kg", en: "Grey (fine-grained): 25 kg · White: 25 kg" } },
+      ],
+    },
+    {
       id: "vitex-classic", brand: "vitex", name: "VITEX CLASSIC", img: "assets/products/vitex-classic.jpg",
       url: "https://www.vitex.gr/product/vitex-classic/",
       cat: { el: "Πλαστικά χρώματα", en: "Interior emulsions" },

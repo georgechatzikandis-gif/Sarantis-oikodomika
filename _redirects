@@ -1,4 +1,27 @@
-# old pages from the previous website on sarantiscompany.gr
-/katastimata/*  /#store2  301
-/katastimata    /  301
-/index.html     /  301
+# Addresses from the previous website on sarantiscompany.gr -> new pages (301 = moved permanently)
+/epikoinonia                /#contact                          301
+/epikoinonia/*              /#contact                          301
+/contact                    /#contact                          301
+/etaireia                   /#about                            301
+/etaireia/*                 /#about                            301
+/i-etaireia                 /#about                            301
+/katastimata/*              /#store2                           301
+/katastimata                /#store2                           301
+/proionta/xromata           /products.html?group=paints        301
+/proionta/xromata/*         /products.html?group=paints        301
+/proionta/chromata          /products.html?group=paints        301
+/proionta/ergaleia          /products.html?group=tools         301
+/proionta/ergaleia/*        /products.html?group=tools         301
+/proionta/ydravlika         /products.html?group=plumbing      301
+/proionta/ydravlika/*       /products.html?group=plumbing      301
+/proionta/monotika          /products.html?group=insulation    301
+/proionta/monotika/*        /products.html?group=insulation    301
+/proionta/stegnotika        /products.html?group=insulation    301
+/proionta/tsimenta          /products.html?group=cement        301
+/proionta/tsimenta/*        /products.html?group=cement        301
+/proionta/kolles            /products.html?group=tiles         301
+/proionta/plakakia          /products.html?group=tiles         301
+/proionta/dapeda            /products.html?brand=newplan       301
+/proionta/*                 /products.html                     301
+/proionta                   /products.html                     301
+/index.html                 /                                  301

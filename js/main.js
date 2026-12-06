@@ -722,6 +722,14 @@
   };
   toTopNow();
   window.addEventListener("load", toTopNow);
+  // arriving with a #section in the link (e.g. sarantiscompany.gr/epikoinonia -> /#contact): go there
+  const jumpTo = window.__sarJump && /^#[\w-]+$/.test(window.__sarJump) && document.querySelector(window.__sarJump);
+  if (jumpTo) {
+    window.addEventListener("load", () => setTimeout(() => {
+      jumpTo.scrollIntoView({ behavior: "auto", block: "start" });
+      jumpTo.querySelectorAll(".reveal-up, .reveal-mask").forEach((el) => el.classList.add("is-in"));
+    }, 1700));
+  }
   // a page restored from the browser's back/forward cache is already exactly as it was: leave it
   document.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest('a[href^="#"]');

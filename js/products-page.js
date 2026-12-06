@@ -58,7 +58,7 @@
     const m = document.querySelector('meta[name="description"]'); if (m && text) m.setAttribute("content", text);
     const c = document.querySelector('link[rel="canonical"]');
     if (c) { const q = new URLSearchParams(); if (group) q.set("group", group); else if (brand !== "all") q.set("brand", brand);
-      const qs = q.toString(); c.setAttribute("href", "https://sarantis-oikodomika.pages.dev/products.html" + (qs ? "?" + qs : "")); }
+      const qs = q.toString(); c.setAttribute("href", "https://sarantiscompany.gr/products.html" + (qs ? "?" + qs : "")); }
   }
   document.addEventListener("langchange", () => setTimeout(() => setMeta(document.getElementById("bheroTag").textContent + (lg() === "en" ? " – Sarantis Building Materials, Rhodes." : " – Σαράντης Οικοδομικά Υλικά, Κρεμαστή Ρόδου.")), 0));
   let lastCount = 0;

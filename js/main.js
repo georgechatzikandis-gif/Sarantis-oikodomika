@@ -725,10 +725,19 @@
   // arriving with a #section in the link (e.g. sarantiscompany.gr/epikoinonia -> /#contact): go there
   const jumpTo = window.__sarJump && /^#[\w-]+$/.test(window.__sarJump) && document.querySelector(window.__sarJump);
   if (jumpTo) {
-    window.addEventListener("load", () => setTimeout(() => {
-      jumpTo.scrollIntoView({ behavior: "auto", block: "start" });
+    const go = () => {
       jumpTo.querySelectorAll(".reveal-up, .reveal-mask").forEach((el) => el.classList.add("is-in"));
-    }, 1700));
+      const prev = document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior = "auto";
+      window.scrollTo(0, jumpTo.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight : 0));
+      document.documentElement.style.scrollBehavior = prev;
+    };
+    // wait until the intro screen is gone, then jump (and once more after images settle)
+    const wait = setInterval(() => {
+      if (document.body.classList.contains("is-loading")) return;
+      clearInterval(wait);
+      go(); setTimeout(go, 700); setTimeout(go, 1600);
+    }, 100);
   }
   // a page restored from the browser's back/forward cache is already exactly as it was: leave it
   document.addEventListener("click", (e) => {

@@ -470,6 +470,25 @@ window.SAR_DATA = {
       ],
     },
     {
+      id: "cat-lightweight", brand: "cat", apparel: true, name: "CAT Μπουφάν εργασίας Lightweight μαύρο", nameEn: "CAT Lightweight work jacket black", img: "assets/products/cat-lightweight-1.jpg", full: "assets/products/cat-lightweight-1.jpg", photo: true,
+      gallery: ["assets/products/cat-lightweight-1.jpg", "assets/products/cat-lightweight-2.jpg", "assets/products/cat-lightweight-3.jpg", "assets/products/cat-lightweight-4.jpg"], price: "129,90 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Ελαφρύ αδιάβροχο μπουφάν εργασίας για κρύες και υγρές μέρες, με αδιαβροχοποίηση 5.000 mm, διαπνοή 5.000 g και ανακυκλωμένη μόνωση για ζεστασιά.",
+              en: "Lightweight waterproof work jacket for cold, wet days, with 5,000 mm waterproofing, 5,000 g breathability and recycled insulation for warmth." },
+      feats: {
+        el: ["Αδιαβροχοποίηση 5.000 mm, διαπνοή 5.000 g, ραφές με ταινία", "Ανακυκλωμένη μόνωση", "Αδιάβροχο κεντρικό φερμουάρ με αντιανεμικό πτερύγιο και προστατευτικό πηγουνιού", "Αφαιρούμενη, ρυθμιζόμενη κουκούλα 3 τεμαχίων με ελαστικό κορδόνι", "Τσέπη στήθους με αδιάβροχο φερμουάρ, εσωτερική τσέπη με Velcro και δύο κάτω εσωτερικές τσέπες", "Ρυθμιζόμενο στρίφωμα με ελαστικό κορδόνι"],
+        en: ["5,000 mm waterproofing, 5,000 g breathability, taped seams", "Recycled insulation", "Waterproof centre zip with storm flap and chin guard", "Detachable, adjustable 3-piece hood with elastic drawcord", "Chest pocket with waterproof zip, Velcro inside pocket and two lower inside-drop pockets", "Adjustable hem with elastic drawcord"],
+      },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "1040038", en: "1040038" } },
+        { k: { el: "Αδιαβροχοποίηση", en: "Waterproofing" }, v: { el: "5.000 mm", en: "5,000 mm" } },
+        { k: { el: "Διαπνοή", en: "Breathability" }, v: { el: "5.000 g", en: "5,000 g" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Μαύρο", en: "Black" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 3XL", en: "S – 3XL" } },
+      ],
+    },
+    {
       id: "cat-tee", brand: "cat", apparel: true, name: "CAT Μπλουζάκι μακρυμάνικο Trademark Tee μαύρο", nameEn: "CAT Trademark long-sleeve tee black", img: "assets/products/cat-tee-1.jpg", full: "assets/products/cat-tee-1.jpg", photo: true,
       gallery: ["assets/products/cat-tee-1.jpg", "assets/products/cat-tee-2.jpg", "assets/products/cat-tee-3.jpg", "assets/products/cat-tee-4.jpg"], price: "25,00 €",
       url: "https://www.cattools.eu",

@@ -439,6 +439,65 @@ window.SAR_DATA = {
       specs: [],
     },
 
+    /* ---------------- CAT workwear ---------------- */
+    {
+      id: "cat-overshirt", brand: "cat", apparel: true, name: "CAT Πουκάμισο εργασίας overshirt με επένδυση μαύρο-πράσινο", nameEn: "CAT Insulated hooded overshirt black-green", img: "assets/products/cat-overshirt-1.jpg", full: "assets/products/cat-overshirt-1.jpg", photo: true,
+      gallery: ["assets/products/cat-overshirt-1.jpg", "assets/products/cat-overshirt-2.jpg", "assets/products/cat-overshirt-3.jpg", "assets/products/cat-overshirt-4.jpg"], price: "99,90 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Ζεστό πουκάμισο εργασίας με επένδυση και κουκούλα, για δουλειά και καθημερινή χρήση. Βαμβάκι έξω, ανακυκλωμένος πολυεστέρας μέσα, με ανακυκλωμένη μόνωση για ζεστασιά.", en: "Warm insulated work overshirt with hood, for work and everyday wear. Cotton outside, recycled polyester inside, with recycled insulation for warmth." },
+      feats: { el: ["Κουκούλα τριών θέσεων με ρυθμιζόμενο κορδόνι", "Δύο τσέπες στο στήθος με κούμπωμα και δύο κάτω εσωτερικές τσέπες", "Εσωτερική τσέπη στήθους με ασφαλές κλείσιμο και εσωτερική τσέπη με δίχτυ", "Κλείσιμο με κουμπιά, ρυθμιζόμενοι καρποί", "Ανακυκλωμένη μόνωση"], en: ["Three-way hood with adjustable drawcord", "Two snap chest pockets and two lower inside-drop pockets", "Secure inside chest pocket and mesh inside pocket", "Button closure, adjustable cuffs", "Recycled insulation"] },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "1040045", en: "1040045" } },
+        { k: { el: "Ύφασμα", en: "Fabric" }, v: { el: "Εξωτερικό 100% βαμβάκι · εσωτερικό 100% ανακυκλωμένος πολυεστέρας", en: "Outer 100% cotton · lining 100% recycled polyester" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Μαύρο-πράσινο", en: "Black-green" } },
+        { k: { el: "Εφαρμογή", en: "Fit" }, v: { el: "Κανονική", en: "Regular" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 3XL", en: "S – 3XL" } },
+      ],
+    },
+    {
+      id: "cat-tradesman", brand: "cat", apparel: true, name: "CAT Μπουφάν εργασίας Bronze Tradesman", nameEn: "CAT Bronze Tradesman work jacket", img: "assets/products/cat-tradesman-1.jpg", full: "assets/products/cat-tradesman-1.jpg", photo: true,
+      gallery: ["assets/products/cat-tradesman-1.jpg", "assets/products/cat-tradesman-2.jpg", "assets/products/cat-tradesman-3.jpg"], price: "134,90 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Ανθεκτικό αδιάβροχο μπουφάν εργασίας για απαιτητικές συνθήκες και εξωτερικούς χώρους, με αδιαβροχοποίηση 10.000 mm και διαπνοή 5.000 g.", en: "Durable waterproof work jacket for tough conditions and outdoor work, with 10,000 mm waterproofing and 5,000 g breathability." },
+      feats: { el: ["Αδιαβροχοποίηση 10.000 mm, διαπνοή 5.000 g", "Αποσπώμενη κουκούλα με επένδυση fleece και εσωτερικές rib μανσέτες", "Ψηλές τσέπες χεριών – προσβάσιμες με ζώνη εργαλείων", "Τσέπη στήθους και εσωτερικές δικτυωτές τσέπες", "Twill 100% πολυεστέρα με TPU, ενισχύσεις Canvas, γέμιση από ανακυκλωμένο πολυεστέρα"], en: ["10,000 mm waterproofing, 5,000 g breathability", "Detachable fleece-lined hood and inner rib cuffs", "High hand pockets – reachable while wearing a tool belt", "Chest pocket and inside mesh pockets", "100% polyester twill with TPU, Canvas reinforcements, recycled polyester fill"] },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "1040071", en: "1040071" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Bronze", en: "Bronze" } },
+        { k: { el: "Εφαρμογή", en: "Fit" }, v: { el: "Κανονική", en: "Regular" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 3XL", en: "S – 3XL" } },
+      ],
+    },
+    {
+      id: "cat-tee", brand: "cat", apparel: true, name: "CAT Μπλουζάκι μακρυμάνικο Trademark Tee μαύρο", nameEn: "CAT Trademark long-sleeve tee black", img: "assets/products/cat-tee-1.jpg", full: "assets/products/cat-tee-1.jpg", photo: true,
+      gallery: ["assets/products/cat-tee-1.jpg", "assets/products/cat-tee-2.jpg", "assets/products/cat-tee-3.jpg", "assets/products/cat-tee-4.jpg"], price: "25,00 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Μακρυμάνικο μπλουζάκι από 100% Ringspun βαμβάκι jersey 200 GSM, άνετο και ανθεκτικό για καθημερινή χρήση και δουλειά.", en: "Long-sleeve tee in 100% ringspun cotton jersey (200 GSM), comfortable and durable for everyday wear and work." },
+      feats: { el: ["100% Ringspun βαμβάκι, 200 GSM", "Λογότυπο CAT στο στήθος και CATERPILLAR στο μανίκι", "Κανονική εφαρμογή για ελευθερία κινήσεων"], en: ["100% ringspun cotton, 200 GSM", "CAT logo on chest and CATERPILLAR on sleeve", "Regular fit for freedom of movement"] },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "1510034-016", en: "1510034-016" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Μαύρο", en: "Black" } },
+        { k: { el: "Εφαρμογή", en: "Fit" }, v: { el: "Κανονική", en: "Regular" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 2XL", en: "S – 2XL" } },
+      ],
+    },
+    {
+      id: "cat-hoodie", brand: "cat", apparel: true, name: "CAT Μπλούζα φούτερ με κουκούλα Trademark μαύρη", nameEn: "CAT Trademark hoodie black", img: "assets/products/cat-hoodie-1.jpg", full: "assets/products/cat-hoodie-1.jpg", photo: true,
+      gallery: ["assets/products/cat-hoodie-1.jpg", "assets/products/cat-hoodie-2.jpg", "assets/products/cat-hoodie-3.jpg", "assets/products/cat-hoodie-4.jpg", "assets/products/cat-hoodie-5.jpg"], price: "69,90 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Ζεστό φούτερ με κουκούλα από βαρύ fleece 360 GSM, με κεντημένο λογότυπο CAT, για δουλειά ή casual εμφάνιση.", en: "Warm hoodie in heavy 360 GSM fleece with embroidered CAT logo, for work or casual wear." },
+      feats: { el: ["Βαρύ fleece 360 GSM – 70% βαμβάκι, 30% πολυεστέρας", "Κεντημένο λογότυπο CAT στο στήθος", "Ρυθμιζόμενη κουκούλα με κορδόνι", "Μεγάλη μπροστινή τσέπη"], en: ["Heavy 360 GSM fleece – 70% cotton, 30% polyester", "Embroidered CAT logo on chest", "Adjustable drawcord hood", "Large front pocket"] },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "W10646-016", en: "W10646-016" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Μαύρο", en: "Black" } },
+        { k: { el: "Εφαρμογή", en: "Fit" }, v: { el: "Κανονική", en: "Regular" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 2XL", en: "S – 2XL" } },
+      ],
+    },
+
     /* ---------------- RAIDER tools ---------------- */
     {
       id: "raider-generator", brand: "raider", name: "RAIDER Γεννήτρια βενζίνης 7.0 HP", nameEn: "RAIDER Petrol generator 7.0 HP", img: "assets/products/raider-generator.jpg", photo: true,

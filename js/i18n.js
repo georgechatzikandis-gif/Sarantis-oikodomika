@@ -160,6 +160,7 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Ένδυση εργασίας": "Workwear",
     "Δείτε προϊόντα": "See products",
     "Δάπεδα · Τοίχοι · Εξωτερικοί χώροι": "Floors · Walls · Outdoors",
     "Ομορφύνετε": "Beautify",

@@ -61,6 +61,7 @@
         <span class="pcard__cat">${esc(p.cat[lg])}</span>
         <h3 class="pcard__name">${esc(pname(p))}</h3>
         <p class="pcard__desc">${esc(p.desc[lg])}</p>
+        ${p.price ? `<span class="pcard__price">${p.price}</span>` : ""}
         <span class="pcard__more">${t.details}${ICON.arrow}</span>
       </div>
     </article>`;
@@ -101,6 +102,7 @@
     const inGroup = (p) => {
       const g = curGroup && DATA.groups && DATA.groups[curGroup];
       if (!g) return true;
+      if (p.apparel && !g.apparel) return false;
       return (g.ids && g.ids.includes(p.id)) || (g.brands && g.brands.includes(p.brand));
     };
     const products = () => DATA.products.filter((p) =>
@@ -189,6 +191,14 @@
       </div>`;
     document.body.appendChild(modal);
     modal.addEventListener("click", (e) => {
+      const th = e.target.closest(".pmodal__thumb");
+      if (th) {
+        const img = modal.querySelector(".pmodal__media > img");
+        img.style.animation = "none"; void img.offsetWidth; img.style.animation = "";
+        img.src = th.dataset.src;
+        modal.querySelectorAll(".pmodal__thumb").forEach((b) => b.classList.toggle("is-on", b === th));
+        return;
+      }
       if (e.target.closest("[data-close]")) closeModal();
       const s = e.target.closest("[data-step]");
       if (s) step(+s.dataset.step);
@@ -232,11 +242,13 @@
         ${p.badge === "new" ? `<span class="pcard__badge">${t.isNew}</span>` : ""}
         <img src="${p.full || (p.photo ? p.img.replace("assets/products/", "assets/products/full/") : p.img)}" alt="${esc(pname(p))}">
         <span class="pmodal__count">${mIdx + 1} / ${mList.length}</span>
+        ${p.gallery && p.gallery.length > 1 ? `<div class="pmodal__thumbs">${p.gallery.map((g, i) => `<button type="button" class="pmodal__thumb${i ? "" : " is-on"}" data-src="${g}" aria-label="${i + 1} / ${p.gallery.length}"><img src="${g}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
       </div>
       <div class="pmodal__info">
         <span class="pcard__cat">${esc(p.cat[lg])}</span>
         <h2 id="pmTitle">${esc(pname(p))}</h2>
         <p class="pmodal__desc">${esc(p.desc[lg])}</p>
+        ${p.price ? `<p class="pmodal__price"><span>${lg === "en" ? "Suggested retail price" : "Προτεινόμενη τιμή λιανικής"}</span><b>${p.price}</b></p>` : ""}
         <h4>${t.features}</h4>
         <ul class="pmodal__feats">${p.feats[lg].map((f, i) => `<li style="--i:${i}">${ICON.check}<span>${esc(f)}</span></li>`).join("")}</ul>
         ${p.specs && p.specs.length ? `<h4>${t.specs}</h4><dl class="pmodal__specs">${p.specs.map((s, i) => `<div style="--i:${i}"><dt>${esc(s.k[lg])}</dt><dd>${esc(s.v[lg])}</dd></div>`).join("")}</dl>` : ""}

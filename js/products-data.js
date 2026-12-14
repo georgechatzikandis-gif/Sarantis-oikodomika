@@ -497,6 +497,24 @@ window.SAR_DATA = {
         { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 2XL", en: "S – 2XL" } },
       ],
     },
+    {
+      id: "cat-hoodie-cream", brand: "cat", apparel: true, name: "CAT Μπλούζα φούτερ με κουκούλα Trademark κρεμ/μπεζ", nameEn: "CAT Trademark hoodie cream/beige", img: "assets/products/cat-hoodie-cream-1.jpg", full: "assets/products/cat-hoodie-cream-1.jpg", photo: true,
+      gallery: ["assets/products/cat-hoodie-cream-1.jpg", "assets/products/cat-hoodie-cream-2.jpg", "assets/products/cat-hoodie-cream-3.jpg", "assets/products/cat-hoodie-cream-4.jpg", "assets/products/cat-hoodie-cream-5.jpg"], price: "69,90 €",
+      url: "https://www.cattools.eu",
+      cat: { el: "Ένδυση εργασίας", en: "Workwear" },
+      desc: { el: "Ζεστό φούτερ με κουκούλα από βαρύ fleece 360 GSM σε κρεμ/μπεζ χρώμα, με κεντημένο λογότυπο CAT, ελαστικότητα 4-Way Stretch και προστασία UPF 50+.",
+              en: "Warm hoodie in heavy 360 GSM fleece in cream/beige, with embroidered CAT logo, 4-way stretch and UPF 50+ sun protection." },
+      feats: {
+        el: ["Βαρύ fleece 360 GSM – 70% βαμβάκι, 30% πολυεστέρας", "4-Way Stretch για ελευθερία κινήσεων", "Προστασία UPF 50+ από την υπεριώδη ακτινοβολία", "Κεντημένο λογότυπο CAT, ρυθμιζόμενη κουκούλα, μεγάλη μπροστινή τσέπη"],
+        en: ["Heavy 360 GSM fleece – 70% cotton, 30% polyester", "4-way stretch for freedom of movement", "UPF 50+ UV protection", "Embroidered CAT logo, adjustable hood, large front pocket"],
+      },
+      specs: [
+        { k: { el: "Κωδικός", en: "Code" }, v: { el: "1050048", en: "1050048" } },
+        { k: { el: "Χρώμα", en: "Colour" }, v: { el: "Κρεμ/μπεζ", en: "Cream/beige" } },
+        { k: { el: "Εφαρμογή", en: "Fit" }, v: { el: "Κανονική", en: "Regular" } },
+        { k: { el: "Μεγέθη", en: "Sizes" }, v: { el: "S – 2XL", en: "S – 2XL" } },
+      ],
+    },
 
     /* ---------------- RAIDER tools ---------------- */
     {

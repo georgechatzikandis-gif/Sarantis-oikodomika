@@ -442,7 +442,7 @@ window.SAR_DATA = {
     /* ---------------- CAT workwear ---------------- */
     {
       id: "cat-overshirt", brand: "cat", apparel: true, name: "CAT Πουκάμισο εργασίας overshirt με επένδυση μαύρο-πράσινο", nameEn: "CAT Insulated hooded overshirt black-green", img: "assets/products/cat-overshirt-1.jpg", full: "assets/products/cat-overshirt-1.jpg", photo: true,
-      gallery: ["assets/products/cat-overshirt-1.jpg", "assets/products/cat-overshirt-2.jpg", "assets/products/cat-overshirt-3.jpg", "assets/products/cat-overshirt-4.jpg"], price: "99,90 €",
+      gallery: ["assets/products/cat-overshirt-1.jpg", "assets/products/cat-overshirt-2.jpg", "assets/products/cat-overshirt-3.jpg", "assets/products/cat-overshirt-4.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Ζεστό πουκάμισο εργασίας με επένδυση και κουκούλα, για δουλειά και καθημερινή χρήση. Βαμβάκι έξω, ανακυκλωμένος πολυεστέρας μέσα, με ανακυκλωμένη μόνωση για ζεστασιά.", en: "Warm insulated work overshirt with hood, for work and everyday wear. Cotton outside, recycled polyester inside, with recycled insulation for warmth." },
@@ -457,7 +457,7 @@ window.SAR_DATA = {
     },
     {
       id: "cat-tradesman", brand: "cat", apparel: true, name: "CAT Μπουφάν εργασίας Bronze Tradesman", nameEn: "CAT Bronze Tradesman work jacket", img: "assets/products/cat-tradesman-1.jpg", full: "assets/products/cat-tradesman-1.jpg", photo: true,
-      gallery: ["assets/products/cat-tradesman-1.jpg", "assets/products/cat-tradesman-2.jpg", "assets/products/cat-tradesman-3.jpg"], price: "134,90 €",
+      gallery: ["assets/products/cat-tradesman-1.jpg", "assets/products/cat-tradesman-2.jpg", "assets/products/cat-tradesman-3.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Ανθεκτικό αδιάβροχο μπουφάν εργασίας για απαιτητικές συνθήκες και εξωτερικούς χώρους, με αδιαβροχοποίηση 10.000 mm και διαπνοή 5.000 g.", en: "Durable waterproof work jacket for tough conditions and outdoor work, with 10,000 mm waterproofing and 5,000 g breathability." },
@@ -471,7 +471,7 @@ window.SAR_DATA = {
     },
     {
       id: "cat-lightweight", brand: "cat", apparel: true, name: "CAT Μπουφάν εργασίας Lightweight μαύρο", nameEn: "CAT Lightweight work jacket black", img: "assets/products/cat-lightweight-1.jpg", full: "assets/products/cat-lightweight-1.jpg", photo: true,
-      gallery: ["assets/products/cat-lightweight-1.jpg", "assets/products/cat-lightweight-2.jpg", "assets/products/cat-lightweight-3.jpg", "assets/products/cat-lightweight-4.jpg"], price: "129,90 €",
+      gallery: ["assets/products/cat-lightweight-1.jpg", "assets/products/cat-lightweight-2.jpg", "assets/products/cat-lightweight-3.jpg", "assets/products/cat-lightweight-4.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Ελαφρύ αδιάβροχο μπουφάν εργασίας για κρύες και υγρές μέρες, με αδιαβροχοποίηση 5.000 mm, διαπνοή 5.000 g και ανακυκλωμένη μόνωση για ζεστασιά.",
@@ -490,7 +490,7 @@ window.SAR_DATA = {
     },
     {
       id: "cat-tee", brand: "cat", apparel: true, name: "CAT Μπλουζάκι μακρυμάνικο Trademark Tee μαύρο", nameEn: "CAT Trademark long-sleeve tee black", img: "assets/products/cat-tee-1.jpg", full: "assets/products/cat-tee-1.jpg", photo: true,
-      gallery: ["assets/products/cat-tee-1.jpg", "assets/products/cat-tee-2.jpg", "assets/products/cat-tee-3.jpg", "assets/products/cat-tee-4.jpg"], price: "25,00 €",
+      gallery: ["assets/products/cat-tee-1.jpg", "assets/products/cat-tee-2.jpg", "assets/products/cat-tee-3.jpg", "assets/products/cat-tee-4.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Μακρυμάνικο μπλουζάκι από 100% Ringspun βαμβάκι jersey 200 GSM, άνετο και ανθεκτικό για καθημερινή χρήση και δουλειά.", en: "Long-sleeve tee in 100% ringspun cotton jersey (200 GSM), comfortable and durable for everyday wear and work." },
@@ -504,7 +504,7 @@ window.SAR_DATA = {
     },
     {
       id: "cat-hoodie", brand: "cat", apparel: true, name: "CAT Μπλούζα φούτερ με κουκούλα Trademark μαύρη", nameEn: "CAT Trademark hoodie black", img: "assets/products/cat-hoodie-1.jpg", full: "assets/products/cat-hoodie-1.jpg", photo: true,
-      gallery: ["assets/products/cat-hoodie-1.jpg", "assets/products/cat-hoodie-2.jpg", "assets/products/cat-hoodie-3.jpg", "assets/products/cat-hoodie-4.jpg", "assets/products/cat-hoodie-5.jpg"], price: "69,90 €",
+      gallery: ["assets/products/cat-hoodie-1.jpg", "assets/products/cat-hoodie-2.jpg", "assets/products/cat-hoodie-3.jpg", "assets/products/cat-hoodie-4.jpg", "assets/products/cat-hoodie-5.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Ζεστό φούτερ με κουκούλα από βαρύ fleece 360 GSM, με κεντημένο λογότυπο CAT, για δουλειά ή casual εμφάνιση.", en: "Warm hoodie in heavy 360 GSM fleece with embroidered CAT logo, for work or casual wear." },
@@ -518,7 +518,7 @@ window.SAR_DATA = {
     },
     {
       id: "cat-hoodie-cream", brand: "cat", apparel: true, name: "CAT Μπλούζα φούτερ με κουκούλα Trademark κρεμ/μπεζ", nameEn: "CAT Trademark hoodie cream/beige", img: "assets/products/cat-hoodie-cream-1.jpg", full: "assets/products/cat-hoodie-cream-1.jpg", photo: true,
-      gallery: ["assets/products/cat-hoodie-cream-1.jpg", "assets/products/cat-hoodie-cream-2.jpg", "assets/products/cat-hoodie-cream-3.jpg", "assets/products/cat-hoodie-cream-4.jpg", "assets/products/cat-hoodie-cream-5.jpg"], price: "69,90 €",
+      gallery: ["assets/products/cat-hoodie-cream-1.jpg", "assets/products/cat-hoodie-cream-2.jpg", "assets/products/cat-hoodie-cream-3.jpg", "assets/products/cat-hoodie-cream-4.jpg", "assets/products/cat-hoodie-cream-5.jpg"],
       url: "https://www.cattools.eu",
       cat: { el: "Ένδυση εργασίας", en: "Workwear" },
       desc: { el: "Ζεστό φούτερ με κουκούλα από βαρύ fleece 360 GSM σε κρεμ/μπεζ χρώμα, με κεντημένο λογότυπο CAT, ελαστικότητα 4-Way Stretch και προστασία UPF 50+.",

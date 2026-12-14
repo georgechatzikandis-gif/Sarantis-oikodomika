@@ -1693,6 +1693,14 @@ html[lang="en"] .store2__badge .ord-en { display: inline; }
 .pmodal__thumbs ~ .pmodal__count, .pmodal__media:has(.pmodal__thumbs) .pmodal__count { bottom: 82px; }
 @media (max-width: 560px) { .pmodal__thumb { width: 44px; height: 44px; } }
 
+/* ---------- CAT workwear section ---------- */
+.catwear { position: relative; overflow: hidden; overflow: clip; background: radial-gradient(ellipse at 80% 0%, rgba(255,205,17,.12), transparent 55%), var(--black); }
+.catwear::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: #ffcd11; }
+.catwear__bg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: flex-end; pointer-events: none; }
+.catwear__bg span { font-size: clamp(160px, 30vw, 460px); font-weight: 900; line-height: .8; color: var(--ghost); letter-spacing: -.03em; transform: translateX(8%); }
+.catwear .container { position: relative; z-index: 1; }
+@media (min-width: 1081px) { #catwearGrid { grid-template-columns: repeat(5, 1fr); } }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }

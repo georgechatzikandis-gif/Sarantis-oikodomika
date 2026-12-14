@@ -931,4 +931,5 @@ window.SAR_DATA.groups = {
   tiles: { el: "Πλακίδια & Κόλλες", en: "Tiles & Adhesives", img: "assets/bg/cat-saws.jpg",
     ids: ["ak-20", "ak-22", "ak-24", "ak-t35", "kapagrip"] },
   plumbing: { el: "Υδραυλικά", en: "Plumbing", img: "assets/bg/storefront.jpg", brands: ["viospiral"] },
+  catwear: { el: "Ενδύματα CAT", en: "CAT Workwear", img: "assets/products/cat-hoodie-4.jpg", apparel: true, apparelOnly: true, brands: ["cat"] },
 };

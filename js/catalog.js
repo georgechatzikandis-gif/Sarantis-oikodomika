@@ -97,16 +97,18 @@
   }
 
   /* A grid that can be filtered by brand */
-  function mount({ grid, tabs, filter = "all", limit = 0, onFilter, brands = null, exclude = null, group = null }) {
+  function mount({ grid, tabs, filter = "all", limit = 0, onFilter, brands = null, exclude = null, group = null, apparel = null }) {
     let current = filter, list = [], curGroup = group;
     const inGroup = (p) => {
       const g = curGroup && DATA.groups && DATA.groups[curGroup];
       if (!g) return true;
       if (p.apparel && !g.apparel) return false;
+      if (g.apparelOnly && !p.apparel) return false;
       return (g.ids && g.ids.includes(p.id)) || (g.brands && g.brands.includes(p.brand));
     };
     const products = () => DATA.products.filter((p) =>
       (!brands || brands.includes(p.brand)) && (!exclude || !exclude.includes(p.brand)) &&
+      (apparel === null || !!p.apparel === apparel) &&
       inGroup(p) && (current === "all" || p.brand === current));
 
     function paint(animate) {

@@ -160,6 +160,12 @@
     "Ελληνικά / English": "Ελληνικά / English",
 
     /* product catalogue */
+    "Ενδύματα CAT": "CAT Workwear",
+    "Ενδύματα": "Workwear",
+    "Ρούχα εργασίας": "Workwear",
+    "που αντέχουν.": "built to last.",
+    "Φούτερ, μπλουζάκια, πουκάμισα και μπουφάν εργασίας CAT, για τη δουλειά και την καθημερινότητα.": "CAT hoodies, tees, overshirts and work jackets, for the job and for everyday wear.",
+    "Όλα τα ενδύματα CAT": "All CAT workwear",
     "Ένδυση εργασίας": "Workwear",
     "Δείτε προϊόντα": "See products",
     "Δάπεδα · Τοίχοι · Εξωτερικοί χώροι": "Floors · Walls · Outdoors",

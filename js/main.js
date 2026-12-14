@@ -806,10 +806,21 @@
     }, { threshold: 0.12 }).observe(dGrid);
   }
 
+  /* ---------- CAT workwear section ---------- */
+  const wGrid = $("#catwearGrid");
+  if (wGrid && window.SarCatalog) {
+    window.SarCatalog.mount({ grid: wGrid, filter: "all", group: "catwear" });
+    new IntersectionObserver(([e], obs) => {
+      if (!e.isIntersecting) return;
+      obs.disconnect();
+      if (!reduceMotion) { wGrid.classList.remove("is-animating"); void wGrid.offsetWidth; wGrid.classList.add("is-animating"); }
+    }, { threshold: 0.12 }).observe(wGrid);
+  }
+
   /* ---------- Tools section (RAIDER / CAT) ---------- */
   const tGrid = $("#toolsGrid");
   if (tGrid && window.SarCatalog) {
-    window.SarCatalog.mount({ grid: tGrid, tabs: $("#toolsTabs"), filter: "all", limit: 8, brands: ["raider", "cat"] });
+    window.SarCatalog.mount({ grid: tGrid, tabs: $("#toolsTabs"), filter: "all", limit: 8, brands: ["raider", "cat"], apparel: false });
     new IntersectionObserver(([e], obs) => {
       if (!e.isIntersecting) return;
       obs.disconnect();

@@ -37,6 +37,10 @@ window.SAR_DATA = {
       name: "NEW PLAN", color: "#8a6a55", img: "assets/products/full/np-lvt-brown-oak.jpg", site: "https://www.newplan.gr",
       tag: { el: "Δάπεδα, πάνελ τοίχου, deck & ξυλεία", en: "Flooring, wall panels, decking & timber" },
     },
+    v33: {
+      name: "V33", color: "#d0021b", img: "assets/partners/v33.jpg", site: "https://www.v33-renovation.gr",
+      tag: { el: "Χρώματα ανακαίνισης για κουζίνα, μπάνιο, δάπεδα & είδη υγιεινής", en: "Renovation paints for kitchen, bathroom, floors & sanitaryware" },
+    },
     viospiral: {
       name: "VIOSPIRAL", color: "#0a6fb7", img: "assets/partners/viospiral.jpg", site: "https://www.viospiral.gr",
       tag: { el: "Υδραυλικά & μπαταρίες μπάνιου και κουζίνας", en: "Plumbing, bathroom & kitchen taps" },
@@ -933,6 +937,56 @@ window.SAR_DATA = {
         { k: { el: "Κωδικός", en: "Code" }, v: { el: "38-01408", en: "38-01408" } },
       ],
     },
+
+    /* ---------------- V33 Renovation ---------------- */
+    {
+      id: "v33-kitchen", brand: "v33", name: "V33 Renovation Perfection Κουζίνα", nameEn: "V33 Renovation Perfection Kitchen", img: "assets/products/v33-kitchen-1.jpg", full: "assets/products/v33-kitchen-1.jpg", photo: true,
+      gallery: ["assets/products/v33-kitchen-1.jpg", "assets/products/v33-kitchen-2.jpg"],
+      url: "https://www.v33-renovation.gr",
+      cat: { el: "Χρώματα ανακαίνισης", en: "Renovation paints" },
+      desc: { el: "Χρώμα ανακαίνισης για ντουλάπια, πάγκους, πλακάκια και συσκευές κουζίνας, με προστασία κατά των λεκέδων.", en: "Renovation paint for kitchen cabinets, worktops, tiles and appliances, with stain protection." },
+      feats: { el: ["Ασπίδα κατά των λεκέδων (Anti-Stain Protection)", "Βάφει απευθείας έπιπλα, πάγκους και πλακάκια", "Υψηλή αντοχή σε γρατζουνιές και κρούσεις"], en: ["Anti-stain protection", "Paints furniture, worktops and tiles directly", "High resistance to scratches and impact"] },
+      specs: [
+        { k: { el: "Απόχρωση", en: "Colour" }, v: { el: "Λευκό σατινέ (και άλλες αποχρώσεις)", en: "White satin (and other colours)" } },
+        { k: { el: "Συσκευασία / απόδοση", en: "Pack / coverage" }, v: { el: "0,75 L ≈ 10 m²", en: "0.75 L ≈ 10 m²" } },
+      ],
+    },
+    {
+      id: "v33-bathroom", brand: "v33", name: "V33 Renovation Perfection Μπάνιο", nameEn: "V33 Renovation Perfection Bathroom", img: "assets/products/v33-bathroom-1.jpg", full: "assets/products/v33-bathroom-1.jpg", photo: true,
+      gallery: ["assets/products/v33-bathroom-1.jpg", "assets/products/v33-bathroom-2.jpg"],
+      url: "https://www.v33-renovation.gr",
+      cat: { el: "Χρώματα ανακαίνισης", en: "Renovation paints" },
+      desc: { el: "Χρώμα ανακαίνισης για πλακάκια και έπιπλα μπάνιου, με αδιάβροχο φράγμα τεχνολογίας Aquaresist®.", en: "Renovation paint for bathroom tiles and furniture, with an Aquaresist® waterproof barrier." },
+      feats: { el: ["Αδιάβροχο φράγμα – τεχνολογία Aquaresist®", "Βάφει απευθείας πλακάκια τοίχου και έπιπλα", "Υψηλή αντοχή στα προϊόντα καθαρισμού"], en: ["Waterproof barrier – Aquaresist® technology", "Paints wall tiles and furniture directly", "High resistance to household cleaners"] },
+      specs: [
+        { k: { el: "Απόχρωση", en: "Colour" }, v: { el: "Λευκό σατινέ (και άλλες αποχρώσεις)", en: "White satin (and other colours)" } },
+        { k: { el: "Συσκευασία / απόδοση", en: "Pack / coverage" }, v: { el: "0,75 L ≈ 10 m²", en: "0.75 L ≈ 10 m²" } },
+      ],
+    },
+    {
+      id: "v33-floors", brand: "v33", name: "V33 Renovation Perfection Δάπεδο & Σκάλες", nameEn: "V33 Renovation Perfection Floors & Stairs", img: "assets/products/v33-floors-1.jpg", full: "assets/products/v33-floors-1.jpg", photo: true,
+      gallery: ["assets/products/v33-floors-1.jpg", "assets/products/v33-floors-2.jpg"],
+      url: "https://www.v33-renovation.gr",
+      cat: { el: "Χρώματα ανακαίνισης", en: "Renovation paints" },
+      desc: { el: "Χρώμα ανακαίνισης για δάπεδα και σκάλες με ενισχυμένη αντοχή τεχνολογίας κεραμικών.", en: "Renovation paint for floors and stairs with enhanced ceramic-technology resistance." },
+      feats: { el: ["Ενισχυμένη προστασία – Ceramic Technology", "Για πλακάκια, ξύλο, laminate, μπετόν", "Υψηλή αντοχή στο συχνό πάτημα"], en: ["Reinforced protection – Ceramic Technology", "For tiles, wood, laminate and concrete", "High resistance to heavy foot traffic"] },
+      specs: [
+        { k: { el: "Απόχρωση", en: "Colour" }, v: { el: "Λευκό σατινέ (και άλλες αποχρώσεις)", en: "White satin (and other colours)" } },
+        { k: { el: "Συσκευασία / απόδοση", en: "Pack / coverage" }, v: { el: "0,75 L ≈ 7,5 m²", en: "0.75 L ≈ 7.5 m²" } },
+      ],
+    },
+    {
+      id: "v33-sanitary", brand: "v33", name: "V33 Renovation Είδη Υγιεινής", nameEn: "V33 Renovation Sanitaryware", img: "assets/products/v33-sanitary-1.jpg", full: "assets/products/v33-sanitary-1.jpg", photo: true,
+      gallery: ["assets/products/v33-sanitary-1.jpg", "assets/products/v33-sanitary-2.jpg"],
+      url: "https://www.v33-renovation.gr",
+      cat: { el: "Χρώματα ανακαίνισης", en: "Renovation paints" },
+      desc: { el: "Χρώμα ανακαίνισης δύο συστατικών για μπανιέρες, ντουζιέρες, νιπτήρες και πλακάκια, 100% αδιάβροχο.", en: "Two-component renovation paint for bathtubs, shower trays, basins and tiles, 100% waterproof." },
+      feats: { el: ["100% αδιάβροχο – τεχνολογία Hydro+®", "Για μπανιέρες, ντουζιέρες, νιπτήρες και πλακάκια", "Δύο συστατικά για σκληρό, ανθεκτικό φινίρισμα"], en: ["100% waterproof – Hydro+® technology", "For bathtubs, shower trays, basins and tiles", "Two components for a hard, durable finish"] },
+      specs: [
+        { k: { el: "Απόχρωση", en: "Colour" }, v: { el: "Λευκό σατινέ (και άλλες αποχρώσεις)", en: "White satin (and other colours)" } },
+        { k: { el: "Συσκευασία / απόδοση", en: "Pack / coverage" }, v: { el: "2 × 0,5 L", en: "2 × 0.5 L" } },
+      ],
+    },
   ],
 };
 
@@ -941,7 +995,7 @@ window.SAR_DATA.groups = {
   cement: { el: "Τσιμέντα & Κονιάματα", en: "Cement & Mortars", img: "assets/bg/mitre-saws.jpg",
     ids: ["ecoflex-gel", "kapa-11", "ak-t35", "kapa-flex", "monokapa-flex", "knauf-fill-finish-light", "knauf-fugenfuller-leicht", "knauf-super-finish"] },
   paints: { el: "Χρώματα & Βερνίκια", en: "Paints & Varnishes", img: "assets/bg/screwdrivers.jpg",
-    ids: ["vitex-classic", "acrylan-max", "acrylan", "acrylan-elastic", "smaltoplast-extra", "smaltoplast-silk", "smaltoplast-kitchen-bath", "smaltoplast-acrylic", "pro-fiber-elastic"] },
+    ids: ["vitex-classic", "acrylan-max", "acrylan", "acrylan-elastic", "smaltoplast-extra", "smaltoplast-silk", "smaltoplast-kitchen-bath", "smaltoplast-acrylic", "pro-fiber-elastic", "v33-kitchen", "v33-bathroom", "v33-floors", "v33-sanitary"] },
   insulation: { el: "Μονωτικά & Στεγανωτικά", en: "Insulation & Waterproofing", img: "assets/bg/isoflex.jpg",
     ids: ["isoflex-pua-590", "isoflex-pu-500", "primer-pu-100", "monoflex-nano-hybrid", "acrylan-elastic", "pro-fiber-elastic", "ecoflex-gel", "kapa-11", "ak-t35", "knauf-guardex"] },
   mesh: { el: "Πλέγματα & Δίχτυα", en: "Mesh & Netting", img: "assets/bg/chains.jpg", ids: [] },

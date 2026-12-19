@@ -1854,3 +1854,13 @@ body:has(.fab.is-open) .to-top { opacity: 0 !important; pointer-events: none !im
 /* contact form highlight when a computer user presses a call button */
 .form.is-flash { animation: formFlash 1.6s var(--ease); }
 @keyframes formFlash { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,214,10,0); } 25% { box-shadow: 0 0 0 4px var(--yellow), 0 0 40px rgba(255,214,10,.45); } }
+
+/* keep the desktop menu on one line now that it has more links */
+.nav__link, .nav__cta { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1500px) {
+  .nav { gap: clamp(12px, 1.4vw, 22px); }
+  .nav__link { font-size: 13px; }
+  .nav__cta { padding: 11px 14px; font-size: 11px; }
+}
+@media (min-width: 901px) and (max-width: 1300px) { .nav__cta { display: none; } }
+@media (min-width: 901px) and (max-width: 1120px) { .header .brand__text small { display: none; } }
